@@ -1,0 +1,1032 @@
+[
+  {
+    "name": "kokoro:0",
+    "label": "英文女声 · af_maple",
+    "speaker": "af_maple",
+    "sid": 0,
+    "culture": "en-US",
+    "gender": "Female",
+    "engine": "Kokoro 本地开源",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "kokoro:1",
+    "label": "英文女声 · af_sol",
+    "speaker": "af_sol",
+    "sid": 1,
+    "culture": "en-US",
+    "gender": "Female",
+    "engine": "Kokoro 本地开源",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "kokoro:2",
+    "label": "英文女声 · bf_vale",
+    "speaker": "bf_vale",
+    "sid": 2,
+    "culture": "en-US",
+    "gender": "Female",
+    "engine": "Kokoro 本地开源",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "kokoro:3",
+    "label": "中文女声 · zf_001",
+    "speaker": "zf_001",
+    "sid": 3,
+    "culture": "zh-CN",
+    "gender": "Female",
+    "engine": "Kokoro 本地开源",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "kokoro:4",
+    "label": "中文女声 · zf_002",
+    "speaker": "zf_002",
+    "sid": 4,
+    "culture": "zh-CN",
+    "gender": "Female",
+    "engine": "Kokoro 本地开源",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "kokoro:5",
+    "label": "中文女声 · zf_003",
+    "speaker": "zf_003",
+    "sid": 5,
+    "culture": "zh-CN",
+    "gender": "Female",
+    "engine": "Kokoro 本地开源",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "kokoro:6",
+    "label": "中文女声 · zf_004",
+    "speaker": "zf_004",
+    "sid": 6,
+    "culture": "zh-CN",
+    "gender": "Female",
+    "engine": "Kokoro 本地开源",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "kokoro:7",
+    "label": "中文女声 · zf_005",
+    "speaker": "zf_005",
+    "sid": 7,
+    "culture": "zh-CN",
+    "gender": "Female",
+    "engine": "Kokoro 本地开源",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "kokoro:8",
+    "label": "中文女声 · zf_006",
+    "speaker": "zf_006",
+    "sid": 8,
+    "culture": "zh-CN",
+    "gender": "Female",
+    "engine": "Kokoro 本地开源",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "kokoro:9",
+    "label": "中文女声 · zf_007",
+    "speaker": "zf_007",
+    "sid": 9,
+    "culture": "zh-CN",
+    "gender": "Female",
+    "engine": "Kokoro 本地开源",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "kokoro:10",
+    "label": "中文女声 · zf_008",
+    "speaker": "zf_008",
+    "sid": 10,
+    "culture": "zh-CN",
+    "gender": "Female",
+    "engine": "Kokoro 本地开源",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "kokoro:11",
+    "label": "中文女声 · zf_017",
+    "speaker": "zf_017",
+    "sid": 11,
+    "culture": "zh-CN",
+    "gender": "Female",
+    "engine": "Kokoro 本地开源",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "kokoro:12",
+    "label": "中文女声 · zf_018",
+    "speaker": "zf_018",
+    "sid": 12,
+    "culture": "zh-CN",
+    "gender": "Female",
+    "engine": "Kokoro 本地开源",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "kokoro:13",
+    "label": "中文女声 · zf_019",
+    "speaker": "zf_019",
+    "sid": 13,
+    "culture": "zh-CN",
+    "gender": "Female",
+    "engine": "Kokoro 本地开源",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "kokoro:14",
+    "label": "中文女声 · zf_021",
+    "speaker": "zf_021",
+    "sid": 14,
+    "culture": "zh-CN",
+    "gender": "Female",
+    "engine": "Kokoro 本地开源",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "kokoro:15",
+    "label": "中文女声 · zf_022",
+    "speaker": "zf_022",
+    "sid": 15,
+    "culture": "zh-CN",
+    "gender": "Female",
+    "engine": "Kokoro 本地开源",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "kokoro:16",
+    "label": "中文女声 · zf_023",
+    "speaker": "zf_023",
+    "sid": 16,
+    "culture": "zh-CN",
+    "gender": "Female",
+    "engine": "Kokoro 本地开源",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "kokoro:17",
+    "label": "中文女声 · zf_024",
+    "speaker": "zf_024",
+    "sid": 17,
+    "culture": "zh-CN",
+    "gender": "Female",
+    "engine": "Kokoro 本地开源",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "kokoro:18",
+    "label": "中文女声 · zf_026",
+    "speaker": "zf_026",
+    "sid": 18,
+    "culture": "zh-CN",
+    "gender": "Female",
+    "engine": "Kokoro 本地开源",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "kokoro:19",
+    "label": "中文女声 · zf_027",
+    "speaker": "zf_027",
+    "sid": 19,
+    "culture": "zh-CN",
+    "gender": "Female",
+    "engine": "Kokoro 本地开源",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "kokoro:20",
+    "label": "中文女声 · zf_028",
+    "speaker": "zf_028",
+    "sid": 20,
+    "culture": "zh-CN",
+    "gender": "Female",
+    "engine": "Kokoro 本地开源",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "kokoro:21",
+    "label": "中文女声 · zf_032",
+    "speaker": "zf_032",
+    "sid": 21,
+    "culture": "zh-CN",
+    "gender": "Female",
+    "engine": "Kokoro 本地开源",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "kokoro:22",
+    "label": "中文女声 · zf_036",
+    "speaker": "zf_036",
+    "sid": 22,
+    "culture": "zh-CN",
+    "gender": "Female",
+    "engine": "Kokoro 本地开源",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "kokoro:23",
+    "label": "中文女声 · zf_038",
+    "speaker": "zf_038",
+    "sid": 23,
+    "culture": "zh-CN",
+    "gender": "Female",
+    "engine": "Kokoro 本地开源",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "kokoro:24",
+    "label": "中文女声 · zf_039",
+    "speaker": "zf_039",
+    "sid": 24,
+    "culture": "zh-CN",
+    "gender": "Female",
+    "engine": "Kokoro 本地开源",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "kokoro:25",
+    "label": "中文女声 · zf_040",
+    "speaker": "zf_040",
+    "sid": 25,
+    "culture": "zh-CN",
+    "gender": "Female",
+    "engine": "Kokoro 本地开源",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "kokoro:26",
+    "label": "中文女声 · zf_042",
+    "speaker": "zf_042",
+    "sid": 26,
+    "culture": "zh-CN",
+    "gender": "Female",
+    "engine": "Kokoro 本地开源",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "kokoro:27",
+    "label": "中文女声 · zf_043",
+    "speaker": "zf_043",
+    "sid": 27,
+    "culture": "zh-CN",
+    "gender": "Female",
+    "engine": "Kokoro 本地开源",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "kokoro:28",
+    "label": "中文女声 · zf_044",
+    "speaker": "zf_044",
+    "sid": 28,
+    "culture": "zh-CN",
+    "gender": "Female",
+    "engine": "Kokoro 本地开源",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "kokoro:29",
+    "label": "中文女声 · zf_046",
+    "speaker": "zf_046",
+    "sid": 29,
+    "culture": "zh-CN",
+    "gender": "Female",
+    "engine": "Kokoro 本地开源",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "kokoro:30",
+    "label": "中文女声 · zf_047",
+    "speaker": "zf_047",
+    "sid": 30,
+    "culture": "zh-CN",
+    "gender": "Female",
+    "engine": "Kokoro 本地开源",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "kokoro:31",
+    "label": "中文女声 · zf_048",
+    "speaker": "zf_048",
+    "sid": 31,
+    "culture": "zh-CN",
+    "gender": "Female",
+    "engine": "Kokoro 本地开源",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "kokoro:32",
+    "label": "中文女声 · zf_049",
+    "speaker": "zf_049",
+    "sid": 32,
+    "culture": "zh-CN",
+    "gender": "Female",
+    "engine": "Kokoro 本地开源",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "kokoro:33",
+    "label": "中文女声 · zf_051",
+    "speaker": "zf_051",
+    "sid": 33,
+    "culture": "zh-CN",
+    "gender": "Female",
+    "engine": "Kokoro 本地开源",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "kokoro:34",
+    "label": "中文女声 · zf_059",
+    "speaker": "zf_059",
+    "sid": 34,
+    "culture": "zh-CN",
+    "gender": "Female",
+    "engine": "Kokoro 本地开源",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "kokoro:35",
+    "label": "中文女声 · zf_060",
+    "speaker": "zf_060",
+    "sid": 35,
+    "culture": "zh-CN",
+    "gender": "Female",
+    "engine": "Kokoro 本地开源",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "kokoro:36",
+    "label": "中文女声 · zf_067",
+    "speaker": "zf_067",
+    "sid": 36,
+    "culture": "zh-CN",
+    "gender": "Female",
+    "engine": "Kokoro 本地开源",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "kokoro:37",
+    "label": "中文女声 · zf_070",
+    "speaker": "zf_070",
+    "sid": 37,
+    "culture": "zh-CN",
+    "gender": "Female",
+    "engine": "Kokoro 本地开源",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "kokoro:38",
+    "label": "中文女声 · zf_071",
+    "speaker": "zf_071",
+    "sid": 38,
+    "culture": "zh-CN",
+    "gender": "Female",
+    "engine": "Kokoro 本地开源",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "kokoro:39",
+    "label": "中文女声 · zf_072",
+    "speaker": "zf_072",
+    "sid": 39,
+    "culture": "zh-CN",
+    "gender": "Female",
+    "engine": "Kokoro 本地开源",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "kokoro:40",
+    "label": "中文女声 · zf_073",
+    "speaker": "zf_073",
+    "sid": 40,
+    "culture": "zh-CN",
+    "gender": "Female",
+    "engine": "Kokoro 本地开源",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "kokoro:41",
+    "label": "中文女声 · zf_074",
+    "speaker": "zf_074",
+    "sid": 41,
+    "culture": "zh-CN",
+    "gender": "Female",
+    "engine": "Kokoro 本地开源",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "kokoro:42",
+    "label": "中文女声 · zf_075",
+    "speaker": "zf_075",
+    "sid": 42,
+    "culture": "zh-CN",
+    "gender": "Female",
+    "engine": "Kokoro 本地开源",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "kokoro:43",
+    "label": "中文女声 · zf_076",
+    "speaker": "zf_076",
+    "sid": 43,
+    "culture": "zh-CN",
+    "gender": "Female",
+    "engine": "Kokoro 本地开源",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "kokoro:44",
+    "label": "中文女声 · zf_077",
+    "speaker": "zf_077",
+    "sid": 44,
+    "culture": "zh-CN",
+    "gender": "Female",
+    "engine": "Kokoro 本地开源",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "kokoro:45",
+    "label": "中文女声 · zf_078",
+    "speaker": "zf_078",
+    "sid": 45,
+    "culture": "zh-CN",
+    "gender": "Female",
+    "engine": "Kokoro 本地开源",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "kokoro:46",
+    "label": "中文女声 · zf_079",
+    "speaker": "zf_079",
+    "sid": 46,
+    "culture": "zh-CN",
+    "gender": "Female",
+    "engine": "Kokoro 本地开源",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "kokoro:47",
+    "label": "中文女声 · zf_083",
+    "speaker": "zf_083",
+    "sid": 47,
+    "culture": "zh-CN",
+    "gender": "Female",
+    "engine": "Kokoro 本地开源",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "kokoro:48",
+    "label": "中文女声 · zf_084",
+    "speaker": "zf_084",
+    "sid": 48,
+    "culture": "zh-CN",
+    "gender": "Female",
+    "engine": "Kokoro 本地开源",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "kokoro:49",
+    "label": "中文女声 · zf_085",
+    "speaker": "zf_085",
+    "sid": 49,
+    "culture": "zh-CN",
+    "gender": "Female",
+    "engine": "Kokoro 本地开源",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "kokoro:50",
+    "label": "中文女声 · zf_086",
+    "speaker": "zf_086",
+    "sid": 50,
+    "culture": "zh-CN",
+    "gender": "Female",
+    "engine": "Kokoro 本地开源",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "kokoro:51",
+    "label": "中文女声 · zf_087",
+    "speaker": "zf_087",
+    "sid": 51,
+    "culture": "zh-CN",
+    "gender": "Female",
+    "engine": "Kokoro 本地开源",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "kokoro:52",
+    "label": "中文女声 · zf_088",
+    "speaker": "zf_088",
+    "sid": 52,
+    "culture": "zh-CN",
+    "gender": "Female",
+    "engine": "Kokoro 本地开源",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "kokoro:53",
+    "label": "中文女声 · zf_090",
+    "speaker": "zf_090",
+    "sid": 53,
+    "culture": "zh-CN",
+    "gender": "Female",
+    "engine": "Kokoro 本地开源",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "kokoro:54",
+    "label": "中文女声 · zf_092",
+    "speaker": "zf_092",
+    "sid": 54,
+    "culture": "zh-CN",
+    "gender": "Female",
+    "engine": "Kokoro 本地开源",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "kokoro:55",
+    "label": "中文女声 · zf_093",
+    "speaker": "zf_093",
+    "sid": 55,
+    "culture": "zh-CN",
+    "gender": "Female",
+    "engine": "Kokoro 本地开源",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "kokoro:56",
+    "label": "中文女声 · zf_094",
+    "speaker": "zf_094",
+    "sid": 56,
+    "culture": "zh-CN",
+    "gender": "Female",
+    "engine": "Kokoro 本地开源",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "kokoro:57",
+    "label": "中文女声 · zf_099",
+    "speaker": "zf_099",
+    "sid": 57,
+    "culture": "zh-CN",
+    "gender": "Female",
+    "engine": "Kokoro 本地开源",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "kokoro:58",
+    "label": "中文男声 · zm_009",
+    "speaker": "zm_009",
+    "sid": 58,
+    "culture": "zh-CN",
+    "gender": "Male",
+    "engine": "Kokoro 本地开源",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "kokoro:59",
+    "label": "中文男声 · zm_010",
+    "speaker": "zm_010",
+    "sid": 59,
+    "culture": "zh-CN",
+    "gender": "Male",
+    "engine": "Kokoro 本地开源",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "kokoro:60",
+    "label": "中文男声 · zm_011",
+    "speaker": "zm_011",
+    "sid": 60,
+    "culture": "zh-CN",
+    "gender": "Male",
+    "engine": "Kokoro 本地开源",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "kokoro:61",
+    "label": "中文男声 · zm_012",
+    "speaker": "zm_012",
+    "sid": 61,
+    "culture": "zh-CN",
+    "gender": "Male",
+    "engine": "Kokoro 本地开源",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "kokoro:62",
+    "label": "中文男声 · zm_013",
+    "speaker": "zm_013",
+    "sid": 62,
+    "culture": "zh-CN",
+    "gender": "Male",
+    "engine": "Kokoro 本地开源",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "kokoro:63",
+    "label": "中文男声 · zm_014",
+    "speaker": "zm_014",
+    "sid": 63,
+    "culture": "zh-CN",
+    "gender": "Male",
+    "engine": "Kokoro 本地开源",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "kokoro:64",
+    "label": "中文男声 · zm_015",
+    "speaker": "zm_015",
+    "sid": 64,
+    "culture": "zh-CN",
+    "gender": "Male",
+    "engine": "Kokoro 本地开源",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "kokoro:65",
+    "label": "中文男声 · zm_016",
+    "speaker": "zm_016",
+    "sid": 65,
+    "culture": "zh-CN",
+    "gender": "Male",
+    "engine": "Kokoro 本地开源",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "kokoro:66",
+    "label": "中文男声 · zm_020",
+    "speaker": "zm_020",
+    "sid": 66,
+    "culture": "zh-CN",
+    "gender": "Male",
+    "engine": "Kokoro 本地开源",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "kokoro:67",
+    "label": "中文男声 · zm_025",
+    "speaker": "zm_025",
+    "sid": 67,
+    "culture": "zh-CN",
+    "gender": "Male",
+    "engine": "Kokoro 本地开源",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "kokoro:68",
+    "label": "中文男声 · zm_029",
+    "speaker": "zm_029",
+    "sid": 68,
+    "culture": "zh-CN",
+    "gender": "Male",
+    "engine": "Kokoro 本地开源",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "kokoro:69",
+    "label": "中文男声 · zm_030",
+    "speaker": "zm_030",
+    "sid": 69,
+    "culture": "zh-CN",
+    "gender": "Male",
+    "engine": "Kokoro 本地开源",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "kokoro:70",
+    "label": "中文男声 · zm_031",
+    "speaker": "zm_031",
+    "sid": 70,
+    "culture": "zh-CN",
+    "gender": "Male",
+    "engine": "Kokoro 本地开源",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "kokoro:71",
+    "label": "中文男声 · zm_033",
+    "speaker": "zm_033",
+    "sid": 71,
+    "culture": "zh-CN",
+    "gender": "Male",
+    "engine": "Kokoro 本地开源",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "kokoro:72",
+    "label": "中文男声 · zm_034",
+    "speaker": "zm_034",
+    "sid": 72,
+    "culture": "zh-CN",
+    "gender": "Male",
+    "engine": "Kokoro 本地开源",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "kokoro:73",
+    "label": "中文男声 · zm_035",
+    "speaker": "zm_035",
+    "sid": 73,
+    "culture": "zh-CN",
+    "gender": "Male",
+    "engine": "Kokoro 本地开源",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "kokoro:74",
+    "label": "中文男声 · zm_037",
+    "speaker": "zm_037",
+    "sid": 74,
+    "culture": "zh-CN",
+    "gender": "Male",
+    "engine": "Kokoro 本地开源",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "kokoro:75",
+    "label": "中文男声 · zm_041",
+    "speaker": "zm_041",
+    "sid": 75,
+    "culture": "zh-CN",
+    "gender": "Male",
+    "engine": "Kokoro 本地开源",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "kokoro:76",
+    "label": "中文男声 · zm_045",
+    "speaker": "zm_045",
+    "sid": 76,
+    "culture": "zh-CN",
+    "gender": "Male",
+    "engine": "Kokoro 本地开源",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "kokoro:77",
+    "label": "中文男声 · zm_050",
+    "speaker": "zm_050",
+    "sid": 77,
+    "culture": "zh-CN",
+    "gender": "Male",
+    "engine": "Kokoro 本地开源",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "kokoro:78",
+    "label": "中文男声 · zm_052",
+    "speaker": "zm_052",
+    "sid": 78,
+    "culture": "zh-CN",
+    "gender": "Male",
+    "engine": "Kokoro 本地开源",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "kokoro:79",
+    "label": "中文男声 · zm_053",
+    "speaker": "zm_053",
+    "sid": 79,
+    "culture": "zh-CN",
+    "gender": "Male",
+    "engine": "Kokoro 本地开源",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "kokoro:80",
+    "label": "中文男声 · zm_054",
+    "speaker": "zm_054",
+    "sid": 80,
+    "culture": "zh-CN",
+    "gender": "Male",
+    "engine": "Kokoro 本地开源",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "kokoro:81",
+    "label": "中文男声 · zm_055",
+    "speaker": "zm_055",
+    "sid": 81,
+    "culture": "zh-CN",
+    "gender": "Male",
+    "engine": "Kokoro 本地开源",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "kokoro:82",
+    "label": "中文男声 · zm_056",
+    "speaker": "zm_056",
+    "sid": 82,
+    "culture": "zh-CN",
+    "gender": "Male",
+    "engine": "Kokoro 本地开源",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "kokoro:83",
+    "label": "中文男声 · zm_057",
+    "speaker": "zm_057",
+    "sid": 83,
+    "culture": "zh-CN",
+    "gender": "Male",
+    "engine": "Kokoro 本地开源",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "kokoro:84",
+    "label": "中文男声 · zm_058",
+    "speaker": "zm_058",
+    "sid": 84,
+    "culture": "zh-CN",
+    "gender": "Male",
+    "engine": "Kokoro 本地开源",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "kokoro:85",
+    "label": "中文男声 · zm_061",
+    "speaker": "zm_061",
+    "sid": 85,
+    "culture": "zh-CN",
+    "gender": "Male",
+    "engine": "Kokoro 本地开源",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "kokoro:86",
+    "label": "中文男声 · zm_062",
+    "speaker": "zm_062",
+    "sid": 86,
+    "culture": "zh-CN",
+    "gender": "Male",
+    "engine": "Kokoro 本地开源",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "kokoro:87",
+    "label": "中文男声 · zm_063",
+    "speaker": "zm_063",
+    "sid": 87,
+    "culture": "zh-CN",
+    "gender": "Male",
+    "engine": "Kokoro 本地开源",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "kokoro:88",
+    "label": "中文男声 · zm_064",
+    "speaker": "zm_064",
+    "sid": 88,
+    "culture": "zh-CN",
+    "gender": "Male",
+    "engine": "Kokoro 本地开源",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "kokoro:89",
+    "label": "中文男声 · zm_065",
+    "speaker": "zm_065",
+    "sid": 89,
+    "culture": "zh-CN",
+    "gender": "Male",
+    "engine": "Kokoro 本地开源",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "kokoro:90",
+    "label": "中文男声 · zm_066",
+    "speaker": "zm_066",
+    "sid": 90,
+    "culture": "zh-CN",
+    "gender": "Male",
+    "engine": "Kokoro 本地开源",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "kokoro:91",
+    "label": "中文男声 · zm_068",
+    "speaker": "zm_068",
+    "sid": 91,
+    "culture": "zh-CN",
+    "gender": "Male",
+    "engine": "Kokoro 本地开源",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "kokoro:92",
+    "label": "中文男声 · zm_069",
+    "speaker": "zm_069",
+    "sid": 92,
+    "culture": "zh-CN",
+    "gender": "Male",
+    "engine": "Kokoro 本地开源",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "kokoro:93",
+    "label": "中文男声 · zm_080",
+    "speaker": "zm_080",
+    "sid": 93,
+    "culture": "zh-CN",
+    "gender": "Male",
+    "engine": "Kokoro 本地开源",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "kokoro:94",
+    "label": "中文男声 · zm_081",
+    "speaker": "zm_081",
+    "sid": 94,
+    "culture": "zh-CN",
+    "gender": "Male",
+    "engine": "Kokoro 本地开源",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "kokoro:95",
+    "label": "中文男声 · zm_082",
+    "speaker": "zm_082",
+    "sid": 95,
+    "culture": "zh-CN",
+    "gender": "Male",
+    "engine": "Kokoro 本地开源",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "kokoro:96",
+    "label": "中文男声 · zm_089",
+    "speaker": "zm_089",
+    "sid": 96,
+    "culture": "zh-CN",
+    "gender": "Male",
+    "engine": "Kokoro 本地开源",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "kokoro:97",
+    "label": "中文男声 · zm_091",
+    "speaker": "zm_091",
+    "sid": 97,
+    "culture": "zh-CN",
+    "gender": "Male",
+    "engine": "Kokoro 本地开源",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "kokoro:98",
+    "label": "中文男声 · zm_095",
+    "speaker": "zm_095",
+    "sid": 98,
+    "culture": "zh-CN",
+    "gender": "Male",
+    "engine": "Kokoro 本地开源",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "kokoro:99",
+    "label": "中文男声 · zm_096",
+    "speaker": "zm_096",
+    "sid": 99,
+    "culture": "zh-CN",
+    "gender": "Male",
+    "engine": "Kokoro 本地开源",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "kokoro:100",
+    "label": "中文男声 · zm_097",
+    "speaker": "zm_097",
+    "sid": 100,
+    "culture": "zh-CN",
+    "gender": "Male",
+    "engine": "Kokoro 本地开源",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "kokoro:101",
+    "label": "中文男声 · zm_098",
+    "speaker": "zm_098",
+    "sid": 101,
+    "culture": "zh-CN",
+    "gender": "Male",
+    "engine": "Kokoro 本地开源",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "kokoro:102",
+    "label": "中文男声 · zm_100",
+    "speaker": "zm_100",
+    "sid": 102,
+    "culture": "zh-CN",
+    "gender": "Male",
+    "engine": "Kokoro 本地开源",
+    "license": "Apache-2.0"
+  }
+]

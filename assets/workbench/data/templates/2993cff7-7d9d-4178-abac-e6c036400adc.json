@@ -1,0 +1,2228 @@
+{
+  "id": "2993cff7-7d9d-4178-abac-e6c036400adc",
+  "versions": [
+    {
+      "name": "知微见著",
+      "createdAt": "2026-11-30T12:50:17.525Z",
+      "content": {
+        "title": "知微见著 · 动效示例",
+        "ratio": "16:9",
+        "background": "#101211",
+        "textColor": "#f4f2ec",
+        "accent": "#74cbdf",
+        "audioVolume": 1,
+        "motionPack": {
+          "group": "阿川·30秒后",
+          "autoSelect": true,
+          "kinds": [
+            "headline",
+            "carousel",
+            "metric",
+            "stagger",
+            "orbit",
+            "glow",
+            "callouts",
+            "focus",
+            "letter_assemble",
+            "isometric_wall",
+            "glitch_title",
+            "page_fan",
+            "speech_bubble",
+            "loading_track",
+            "text_cylinder",
+            "code_cascade",
+            "nested_scope",
+            "definition",
+            "icon_grid",
+            "pair_matrix",
+            "spotlight",
+            "word_wall",
+            "device_pair",
+            "route",
+            "media_stack",
+            "token_split",
+            "evidence",
+            "check_grid",
+            "capacity",
+            "retrieval",
+            "vector",
+            "compare",
+            "vertical_steps",
+            "hub",
+            "bracket",
+            "goal_ring",
+            "branch",
+            "path_compare",
+            "book",
+            "asset_folder",
+            "progressive",
+            "ports",
+            "funnel",
+            "memory",
+            "boundary",
+            "loop",
+            "summary_table",
+            "delegation",
+            "system_network",
+            "quote_paper"
+          ],
+          "version": 1,
+          "sourceStudy": "reference-expansion",
+          "notes": "融合参考片开场与后段的可换题动效，根据文稿语义灵活编排，不受原片30秒分段限制。",
+          "sources": [
+            {
+              "templateId": "21ece87d-9d27-41f4-b4e9-49b5d91518d3",
+              "window": "0–30秒"
+            },
+            {
+              "templateId": "2993cff7-7d9d-4178-abac-e6c036400adc",
+              "window": "30秒后"
+            }
+          ]
+        },
+        "scenes": [
+          {
+            "text": "太阳照射水面，液态水逐渐变成水蒸气。",
+            "duration": 4,
+            "layout": "center",
+            "layers": [],
+            "transition": "cut",
+            "transitionDuration": 0.2,
+            "gradient": false,
+            "orbitWords": [],
+            "accentText": "",
+            "effect": {
+              "version": 1,
+              "kind": "headline",
+              "pace": 1,
+              "intensity": 1,
+              "options": {
+                "fontScale": 1,
+                "spread": 1,
+                "stagger": 0.18,
+                "enter": 0.45,
+                "exit": 0.16,
+                "lineWidth": 3,
+                "radius": 18
+              },
+              "binding": {
+                "forText": "太阳照射水面，液态水逐渐变成水蒸气。",
+                "title": "知微见著 · 动效示例",
+                "hero": "太阳",
+                "source": "text",
+                "labels": [
+                  "照射",
+                  "水面",
+                  "液态",
+                  "水蒸气"
+                ],
+                "notes": [
+                  "太阳照射水面",
+                  "液态水逐渐变成水蒸气"
+                ]
+              }
+            }
+          },
+          {
+            "text": "水蒸气随空气上升，进入温度较低的高空。",
+            "duration": 4,
+            "layout": "center",
+            "layers": [],
+            "transition": "push",
+            "transitionDuration": 0.2,
+            "gradient": false,
+            "orbitWords": [],
+            "accentText": "",
+            "effect": {
+              "version": 1,
+              "kind": "carousel",
+              "pace": 1,
+              "intensity": 1,
+              "options": {
+                "fontScale": 1,
+                "spread": 1,
+                "stagger": 0.18,
+                "enter": 0.45,
+                "exit": 0.16,
+                "lineWidth": 3,
+                "radius": 18
+              },
+              "binding": {
+                "forText": "水蒸气随空气上升，进入温度较低的高空。",
+                "title": "知微见著 · 动效示例",
+                "hero": "水蒸气",
+                "source": "text",
+                "labels": [
+                  "空气",
+                  "上升",
+                  "温度",
+                  "高空"
+                ],
+                "notes": [
+                  "水蒸气随空气上升",
+                  "进入温度较低的高空"
+                ]
+              }
+            }
+          },
+          {
+            "text": "空气冷却后，水蒸气在微小颗粒上凝结成小水滴。",
+            "duration": 4,
+            "layout": "center",
+            "layers": [],
+            "transition": "cut",
+            "transitionDuration": 0.2,
+            "gradient": false,
+            "orbitWords": [],
+            "accentText": "",
+            "effect": {
+              "version": 1,
+              "kind": "metric",
+              "pace": 1,
+              "intensity": 1,
+              "options": {
+                "fontScale": 1,
+                "spread": 1,
+                "stagger": 0.18,
+                "enter": 0.45,
+                "exit": 0.16,
+                "lineWidth": 3,
+                "radius": 18
+              },
+              "binding": {
+                "forText": "空气冷却后，水蒸气在微小颗粒上凝结成小水滴。",
+                "title": "知微见著 · 动效示例",
+                "hero": "空气",
+                "source": "text",
+                "labels": [
+                  "冷却",
+                  "水蒸气",
+                  "微小",
+                  "颗粒",
+                  "凝结",
+                  "水滴"
+                ],
+                "notes": [
+                  "空气冷却后",
+                  "水蒸气在微小颗粒上凝结成小水滴"
+                ]
+              }
+            }
+          },
+          {
+            "text": "大量小水滴和冰晶聚集在一起，就形成了云。",
+            "duration": 4,
+            "layout": "center",
+            "layers": [],
+            "transition": "cut",
+            "transitionDuration": 0.2,
+            "gradient": false,
+            "orbitWords": [],
+            "accentText": "",
+            "effect": {
+              "version": 1,
+              "kind": "stagger",
+              "pace": 1,
+              "intensity": 1,
+              "options": {
+                "fontScale": 1,
+                "spread": 1,
+                "stagger": 0.18,
+                "enter": 0.45,
+                "exit": 0.16,
+                "lineWidth": 3,
+                "radius": 18
+              },
+              "binding": {
+                "forText": "大量小水滴和冰晶聚集在一起，就形成了云。",
+                "title": "知微见著 · 动效示例",
+                "hero": "大量",
+                "source": "text",
+                "labels": [
+                  "水滴",
+                  "冰晶",
+                  "聚集",
+                  "在一起"
+                ],
+                "notes": [
+                  "大量小水滴和冰晶聚集在一起",
+                  "就形成了云"
+                ]
+              }
+            }
+          },
+          {
+            "text": "云中的小水滴相互碰撞，逐渐长成更大的水滴。",
+            "duration": 4,
+            "layout": "center",
+            "layers": [],
+            "transition": "push",
+            "transitionDuration": 0.2,
+            "gradient": false,
+            "orbitWords": [],
+            "accentText": "",
+            "effect": {
+              "version": 1,
+              "kind": "orbit",
+              "pace": 1,
+              "intensity": 1,
+              "options": {
+                "fontScale": 1,
+                "spread": 1,
+                "stagger": 0.18,
+                "enter": 0.45,
+                "exit": 0.16,
+                "lineWidth": 3,
+                "radius": 18
+              },
+              "binding": {
+                "forText": "云中的小水滴相互碰撞，逐渐长成更大的水滴。",
+                "title": "知微见著 · 动效示例",
+                "hero": "中的",
+                "source": "text",
+                "labels": [
+                  "水滴",
+                  "相互",
+                  "碰撞",
+                  "长成",
+                  "更大"
+                ],
+                "notes": [
+                  "云中的小水滴相互碰撞",
+                  "逐渐长成更大的水滴"
+                ]
+              }
+            }
+          },
+          {
+            "text": "水滴足够大时，就会落向地面，形成降雨。",
+            "duration": 4,
+            "layout": "center",
+            "layers": [],
+            "transition": "cut",
+            "transitionDuration": 0.2,
+            "gradient": false,
+            "orbitWords": [],
+            "accentText": "",
+            "effect": {
+              "version": 1,
+              "kind": "glow",
+              "pace": 1,
+              "intensity": 1,
+              "options": {
+                "fontScale": 1,
+                "spread": 1,
+                "stagger": 0.18,
+                "enter": 0.45,
+                "exit": 0.16,
+                "lineWidth": 3,
+                "radius": 18
+              },
+              "binding": {
+                "forText": "水滴足够大时，就会落向地面，形成降雨。",
+                "title": "知微见著 · 动效示例",
+                "hero": "水滴",
+                "source": "text",
+                "labels": [
+                  "足够",
+                  "地面",
+                  "降雨"
+                ],
+                "notes": [
+                  "水滴足够大时",
+                  "就会落向地面",
+                  "形成降雨"
+                ]
+              }
+            }
+          },
+          {
+            "text": "落到地面的水，有的流入河流，有的渗入土壤。",
+            "duration": 4,
+            "layout": "center",
+            "layers": [],
+            "transition": "cut",
+            "transitionDuration": 0.2,
+            "gradient": false,
+            "orbitWords": [],
+            "accentText": "",
+            "effect": {
+              "version": 1,
+              "kind": "callouts",
+              "pace": 1,
+              "intensity": 1,
+              "options": {
+                "fontScale": 1,
+                "spread": 1,
+                "stagger": 0.18,
+                "enter": 0.45,
+                "exit": 0.16,
+                "lineWidth": 3,
+                "radius": 18
+              },
+              "binding": {
+                "forText": "落到地面的水，有的流入河流，有的渗入土壤。",
+                "title": "知微见著 · 动效示例",
+                "hero": "落到",
+                "source": "text",
+                "labels": [
+                  "地面",
+                  "流入",
+                  "河流",
+                  "渗入",
+                  "土壤"
+                ],
+                "notes": [
+                  "落到地面的水",
+                  "有的流入河流",
+                  "有的渗入土壤"
+                ]
+              }
+            }
+          },
+          {
+            "text": "河水流向海洋，水还会继续蒸发，水循环不断进行。",
+            "duration": 4,
+            "layout": "center",
+            "layers": [],
+            "transition": "push",
+            "transitionDuration": 0.2,
+            "gradient": false,
+            "orbitWords": [],
+            "accentText": "",
+            "effect": {
+              "version": 1,
+              "kind": "focus",
+              "pace": 1,
+              "intensity": 1,
+              "options": {
+                "fontScale": 1,
+                "spread": 1,
+                "stagger": 0.18,
+                "enter": 0.45,
+                "exit": 0.16,
+                "lineWidth": 3,
+                "radius": 18
+              },
+              "binding": {
+                "forText": "河水流向海洋，水还会继续蒸发，水循环不断进行。",
+                "title": "知微见著 · 动效示例",
+                "hero": "河水",
+                "source": "text",
+                "labels": [
+                  "流向",
+                  "海洋",
+                  "继续",
+                  "蒸发",
+                  "循环"
+                ],
+                "notes": [
+                  "河水流向海洋",
+                  "水还会继续蒸发",
+                  "水循环不断进行"
+                ]
+              }
+            }
+          },
+          {
+            "text": "把阅读笔记中的关键词，整理成清楚的目录。",
+            "duration": 3,
+            "layout": "center",
+            "layers": [],
+            "transition": "cut",
+            "transitionDuration": 0.2,
+            "accentText": "",
+            "orbitWords": [],
+            "gradient": false,
+            "effect": {
+              "version": 1,
+              "kind": "letter_assemble",
+              "pace": 1,
+              "intensity": 1,
+              "options": {
+                "fontScale": 1,
+                "spread": 1,
+                "stagger": 0.18,
+                "enter": 0.45,
+                "exit": 0.16,
+                "lineWidth": 3,
+                "radius": 18
+              },
+              "binding": {
+                "forText": "把阅读笔记中的关键词，整理成清楚的目录。",
+                "title": "知微见著 · 动效示例",
+                "hero": "关键词",
+                "source": "text",
+                "labels": [
+                  "笔记",
+                  "中的",
+                  "整理",
+                  "清楚",
+                  "目录"
+                ],
+                "notes": [
+                  "把阅读笔记中的关键词",
+                  "整理成清楚的目录"
+                ]
+              }
+            }
+          },
+          {
+            "text": "书名、作者、分类和阅读笔记，可以分别放进信息卡。",
+            "duration": 3,
+            "layout": "center",
+            "layers": [],
+            "transition": "cut",
+            "transitionDuration": 0.2,
+            "accentText": "",
+            "orbitWords": [],
+            "gradient": false,
+            "effect": {
+              "version": 1,
+              "kind": "isometric_wall",
+              "pace": 1,
+              "intensity": 1,
+              "options": {
+                "fontScale": 1,
+                "spread": 1,
+                "stagger": 0.18,
+                "enter": 0.45,
+                "exit": 0.16,
+                "lineWidth": 3,
+                "radius": 18
+              },
+              "binding": {
+                "forText": "书名、作者、分类和阅读笔记，可以分别放进信息卡。",
+                "title": "知微见著 · 动效示例",
+                "hero": "信息卡",
+                "source": "text",
+                "labels": [
+                  "作者",
+                  "分类",
+                  "阅读",
+                  "笔记",
+                  "分别"
+                ],
+                "notes": [
+                  "书名、作者、分类和阅读笔记",
+                  "可以分别放进信息卡"
+                ]
+              }
+            }
+          },
+          {
+            "text": "先确定整理目标，再处理书架上的书。",
+            "duration": 3,
+            "layout": "center",
+            "layers": [],
+            "transition": "cut",
+            "transitionDuration": 0.2,
+            "accentText": "",
+            "orbitWords": [],
+            "gradient": false,
+            "effect": {
+              "version": 1,
+              "kind": "glitch_title",
+              "pace": 1,
+              "intensity": 1,
+              "options": {
+                "fontScale": 1,
+                "spread": 1,
+                "stagger": 0.18,
+                "enter": 0.45,
+                "exit": 0.16,
+                "lineWidth": 3,
+                "radius": 18
+              },
+              "binding": {
+                "forText": "先确定整理目标，再处理书架上的书。",
+                "title": "知微见著 · 动效示例",
+                "hero": "整理目标",
+                "source": "text",
+                "labels": [
+                  "处理",
+                  "书架"
+                ],
+                "notes": [
+                  "先确定整理目标",
+                  "再处理书架上的书"
+                ]
+              }
+            }
+          },
+          {
+            "text": "翻开目录，找到章节，再回到需要的页面。",
+            "duration": 3,
+            "layout": "center",
+            "layers": [],
+            "transition": "cut",
+            "transitionDuration": 0.2,
+            "accentText": "",
+            "orbitWords": [],
+            "gradient": false,
+            "effect": {
+              "version": 1,
+              "kind": "page_fan",
+              "pace": 1,
+              "intensity": 1,
+              "options": {
+                "fontScale": 1,
+                "spread": 1,
+                "stagger": 0.18,
+                "enter": 0.45,
+                "exit": 0.16,
+                "lineWidth": 3,
+                "radius": 18
+              },
+              "binding": {
+                "forText": "翻开目录，找到章节，再回到需要的页面。",
+                "title": "知微见著 · 动效示例",
+                "hero": "目录",
+                "source": "text",
+                "labels": [
+                  "找到",
+                  "章节",
+                  "再回到"
+                ],
+                "notes": [
+                  "翻开目录",
+                  "找到章节",
+                  "再回到需要的页面"
+                ]
+              }
+            }
+          },
+          {
+            "text": "先把常用书放到容易取到的位置，再给它们贴上分类标签。",
+            "duration": 3,
+            "layout": "center",
+            "layers": [],
+            "transition": "cut",
+            "transitionDuration": 0.2,
+            "accentText": "",
+            "orbitWords": [],
+            "gradient": false,
+            "effect": {
+              "version": 1,
+              "kind": "speech_bubble",
+              "pace": 1,
+              "intensity": 1,
+              "options": {
+                "fontScale": 1,
+                "spread": 1,
+                "stagger": 0.18,
+                "enter": 0.45,
+                "exit": 0.16,
+                "lineWidth": 3,
+                "radius": 18
+              },
+              "binding": {
+                "forText": "先把常用书放到容易取到的位置，再给它们贴上分类标签。",
+                "title": "知微见著 · 动效示例",
+                "hero": "常用书",
+                "source": "text",
+                "labels": [
+                  "容易",
+                  "位置",
+                  "分类",
+                  "标签"
+                ],
+                "notes": [
+                  "先把常用书放到容易取到的位置",
+                  "再给它们贴上分类标签"
+                ]
+              }
+            }
+          },
+          {
+            "text": "资料进入整理区，按当前目录逐项归档。",
+            "duration": 3,
+            "layout": "center",
+            "layers": [],
+            "transition": "cut",
+            "transitionDuration": 0.2,
+            "accentText": "",
+            "orbitWords": [],
+            "gradient": false,
+            "effect": {
+              "version": 1,
+              "kind": "loading_track",
+              "pace": 1,
+              "intensity": 1,
+              "options": {
+                "fontScale": 1,
+                "spread": 1,
+                "stagger": 0.18,
+                "enter": 0.45,
+                "exit": 0.16,
+                "lineWidth": 3,
+                "radius": 18
+              },
+              "binding": {
+                "forText": "资料进入整理区，按当前目录逐项归档。",
+                "title": "知微见著 · 动效示例",
+                "hero": "资料",
+                "source": "text",
+                "labels": [
+                  "整理",
+                  "目录",
+                  "归档"
+                ],
+                "notes": [
+                  "资料进入整理区",
+                  "按当前目录逐项归档"
+                ]
+              }
+            }
+          },
+          {
+            "text": "书名、作者、分类、目录和阅读笔记，共同描述一本书。",
+            "duration": 3,
+            "layout": "center",
+            "layers": [],
+            "transition": "cut",
+            "transitionDuration": 0.2,
+            "accentText": "",
+            "orbitWords": [],
+            "gradient": false,
+            "effect": {
+              "version": 1,
+              "kind": "text_cylinder",
+              "pace": 1,
+              "intensity": 1,
+              "options": {
+                "fontScale": 1,
+                "spread": 1,
+                "stagger": 0.18,
+                "enter": 0.45,
+                "exit": 0.16,
+                "lineWidth": 3,
+                "radius": 18
+              },
+              "binding": {
+                "forText": "书名、作者、分类、目录和阅读笔记，共同描述一本书。",
+                "title": "知微见著 · 动效示例",
+                "hero": "书名",
+                "source": "text",
+                "labels": [
+                  "作者",
+                  "分类",
+                  "目录",
+                  "阅读",
+                  "笔记",
+                  "描述"
+                ],
+                "notes": [
+                  "书名、作者、分类、目录和阅读笔记",
+                  "共同描述一本书"
+                ]
+              }
+            }
+          },
+          {
+            "text": "整理阅读笔记时，先保留原文，再提取重点，最后生成目录。",
+            "duration": 3,
+            "layout": "center",
+            "layers": [],
+            "transition": "cut",
+            "transitionDuration": 0.2,
+            "accentText": "",
+            "orbitWords": [],
+            "gradient": false,
+            "effect": {
+              "version": 1,
+              "kind": "code_cascade",
+              "pace": 1,
+              "intensity": 1,
+              "options": {
+                "fontScale": 1,
+                "spread": 1,
+                "stagger": 0.18,
+                "enter": 0.45,
+                "exit": 0.16,
+                "lineWidth": 3,
+                "radius": 18
+              },
+              "binding": {
+                "forText": "整理阅读笔记时，先保留原文，再提取重点，最后生成目录。",
+                "title": "知微见著 · 动效示例",
+                "hero": "阅读笔记",
+                "source": "text",
+                "labels": [
+                  "保留",
+                  "原文",
+                  "提取",
+                  "重点"
+                ],
+                "notes": [
+                  "整理阅读笔记时",
+                  "先保留原文",
+                  "再提取重点"
+                ]
+              }
+            }
+          },
+          {
+            "text": "书架包含不同的分区，其中一个分区存放文学类书籍。",
+            "duration": 3,
+            "layout": "center",
+            "layers": [],
+            "transition": "cut",
+            "transitionDuration": 0.2,
+            "accentText": "",
+            "orbitWords": [],
+            "gradient": false,
+            "effect": {
+              "version": 1,
+              "kind": "nested_scope",
+              "pace": 1,
+              "intensity": 1,
+              "options": {
+                "fontScale": 1,
+                "spread": 1,
+                "stagger": 0.18,
+                "enter": 0.45,
+                "exit": 0.16,
+                "lineWidth": 3,
+                "radius": 18
+              },
+              "binding": {
+                "forText": "书架包含不同的分区，其中一个分区存放文学类书籍。",
+                "title": "知微见著 · 动效示例",
+                "hero": "书架",
+                "source": "text",
+                "labels": [
+                  "存放",
+                  "文学",
+                  "书籍"
+                ],
+                "notes": [
+                  "书架包含不同的分区",
+                  "其中一个分区存放文学类书籍"
+                ]
+              }
+            }
+          },
+          {
+            "text": "目录把书籍的内容按章节组织起来，方便读者查找。",
+            "duration": 3,
+            "layout": "center",
+            "layers": [],
+            "transition": "cut",
+            "transitionDuration": 0.2,
+            "accentText": "",
+            "orbitWords": [],
+            "gradient": false,
+            "effect": {
+              "version": 1,
+              "kind": "definition",
+              "pace": 1,
+              "intensity": 1,
+              "options": {
+                "fontScale": 1,
+                "spread": 1,
+                "stagger": 0.18,
+                "enter": 0.45,
+                "exit": 0.16,
+                "lineWidth": 3,
+                "radius": 18
+              },
+              "binding": {
+                "forText": "目录把书籍的内容按章节组织起来，方便读者查找。",
+                "title": "知微见著 · 动效示例",
+                "hero": "目录",
+                "source": "text",
+                "labels": [
+                  "书籍",
+                  "内容",
+                  "章节",
+                  "组织",
+                  "读者",
+                  "查找"
+                ],
+                "notes": [
+                  "目录把书籍的内容按章节组织起来",
+                  "方便读者查找"
+                ]
+              }
+            }
+          },
+          {
+            "text": "一本书的记录可以包含书名、作者、分类和阅读笔记。",
+            "duration": 3,
+            "layout": "center",
+            "layers": [],
+            "transition": "cut",
+            "transitionDuration": 0.2,
+            "accentText": "",
+            "orbitWords": [],
+            "gradient": false,
+            "effect": {
+              "version": 1,
+              "kind": "icon_grid",
+              "pace": 1,
+              "intensity": 1,
+              "options": {
+                "fontScale": 1,
+                "spread": 1,
+                "stagger": 0.18,
+                "enter": 0.45,
+                "exit": 0.16,
+                "lineWidth": 3,
+                "radius": 18
+              },
+              "binding": {
+                "forText": "一本书的记录可以包含书名、作者、分类和阅读笔记。",
+                "title": "知微见著 · 动效示例",
+                "hero": "一本书",
+                "source": "text",
+                "labels": [
+                  "记录",
+                  "书名",
+                  "作者",
+                  "分类",
+                  "阅读",
+                  "笔记"
+                ],
+                "notes": [
+                  "一本书的记录可以包含书名、作者、分类和阅读笔记"
+                ]
+              }
+            }
+          },
+          {
+            "text": "书籍按类别分组，分类标签与对应的书架位置配对。",
+            "duration": 3,
+            "layout": "center",
+            "layers": [],
+            "transition": "cut",
+            "transitionDuration": 0.2,
+            "accentText": "",
+            "orbitWords": [],
+            "gradient": false,
+            "effect": {
+              "version": 1,
+              "kind": "pair_matrix",
+              "pace": 1,
+              "intensity": 1,
+              "options": {
+                "fontScale": 1,
+                "spread": 1,
+                "stagger": 0.18,
+                "enter": 0.45,
+                "exit": 0.16,
+                "lineWidth": 3,
+                "radius": 18
+              },
+              "binding": {
+                "forText": "书籍按类别分组，分类标签与对应的书架位置配对。",
+                "title": "知微见著 · 动效示例",
+                "hero": "分类标签",
+                "source": "text",
+                "labels": [
+                  "类别",
+                  "分组",
+                  "书架",
+                  "位置"
+                ],
+                "notes": [
+                  "书籍按类别分组",
+                  "分类标签与对应的书架位置配对"
+                ]
+              }
+            }
+          },
+          {
+            "text": "先查看目录，再把注意力集中到需要的章节。",
+            "duration": 3,
+            "layout": "center",
+            "layers": [],
+            "transition": "cut",
+            "transitionDuration": 0.2,
+            "accentText": "",
+            "orbitWords": [],
+            "gradient": false,
+            "effect": {
+              "version": 1,
+              "kind": "spotlight",
+              "pace": 1,
+              "intensity": 1,
+              "options": {
+                "fontScale": 1,
+                "spread": 1,
+                "stagger": 0.18,
+                "enter": 0.45,
+                "exit": 0.16,
+                "lineWidth": 3,
+                "radius": 18
+              },
+              "binding": {
+                "forText": "先查看目录，再把注意力集中到需要的章节。",
+                "title": "知微见著 · 动效示例",
+                "hero": "章节",
+                "source": "text",
+                "labels": [
+                  "目录",
+                  "注意力",
+                  "集中"
+                ],
+                "notes": [
+                  "先查看目录",
+                  "再把注意力集中到需要的章节"
+                ]
+              }
+            }
+          },
+          {
+            "text": "书名、作者、分类、章节和笔记，组成可以检索的信息。",
+            "duration": 3,
+            "layout": "center",
+            "layers": [],
+            "transition": "cut",
+            "transitionDuration": 0.2,
+            "accentText": "",
+            "orbitWords": [],
+            "gradient": false,
+            "effect": {
+              "version": 1,
+              "kind": "word_wall",
+              "pace": 1,
+              "intensity": 1,
+              "options": {
+                "fontScale": 1,
+                "spread": 1,
+                "stagger": 0.18,
+                "enter": 0.45,
+                "exit": 0.16,
+                "lineWidth": 3,
+                "radius": 18
+              },
+              "binding": {
+                "forText": "书名、作者、分类、章节和笔记，组成可以检索的信息。",
+                "title": "知微见著 · 动效示例",
+                "hero": "信息",
+                "source": "text",
+                "labels": [
+                  "作者",
+                  "分类",
+                  "章节",
+                  "笔记",
+                  "组成",
+                  "检索"
+                ],
+                "notes": [
+                  "书名、作者、分类、章节和笔记",
+                  "组成可以检索的信息"
+                ]
+              }
+            }
+          },
+          {
+            "text": "两个阅读界面都能展示目录，也能记录当前章节。",
+            "duration": 3,
+            "layout": "center",
+            "layers": [],
+            "transition": "cut",
+            "transitionDuration": 0.2,
+            "accentText": "",
+            "orbitWords": [],
+            "gradient": false,
+            "effect": {
+              "version": 1,
+              "kind": "device_pair",
+              "pace": 1,
+              "intensity": 1,
+              "options": {
+                "fontScale": 1,
+                "spread": 1,
+                "stagger": 0.18,
+                "enter": 0.45,
+                "exit": 0.16,
+                "lineWidth": 3,
+                "radius": 18
+              },
+              "binding": {
+                "forText": "两个阅读界面都能展示目录，也能记录当前章节。",
+                "title": "知微见著 · 动效示例",
+                "hero": "目录",
+                "source": "text",
+                "labels": [
+                  "界面",
+                  "都能",
+                  "展示",
+                  "也能",
+                  "记录"
+                ],
+                "notes": [
+                  "两个阅读界面都能展示目录",
+                  "也能记录当前章节"
+                ]
+              }
+            }
+          },
+          {
+            "text": "先收集书籍，再按主题分类，最后贴好标签。",
+            "duration": 3,
+            "layout": "center",
+            "layers": [],
+            "transition": "cut",
+            "transitionDuration": 0.2,
+            "accentText": "",
+            "orbitWords": [],
+            "gradient": false,
+            "effect": {
+              "version": 1,
+              "kind": "route",
+              "pace": 1,
+              "intensity": 1,
+              "options": {
+                "fontScale": 1,
+                "spread": 1,
+                "stagger": 0.18,
+                "enter": 0.45,
+                "exit": 0.16,
+                "lineWidth": 3,
+                "radius": 18
+              },
+              "binding": {
+                "forText": "先收集书籍，再按主题分类，最后贴好标签。",
+                "title": "知微见著 · 动效示例",
+                "hero": "分类",
+                "source": "text",
+                "labels": [
+                  "书籍",
+                  "再按",
+                  "主题",
+                  "标签"
+                ],
+                "notes": [
+                  "先收集书籍",
+                  "再按主题分类",
+                  "最后贴好标签"
+                ]
+              }
+            }
+          },
+          {
+            "text": "封面、目录和笔记三张信息卡，可以分别保存。",
+            "duration": 3,
+            "layout": "center",
+            "layers": [],
+            "transition": "cut",
+            "transitionDuration": 0.2,
+            "accentText": "",
+            "orbitWords": [],
+            "gradient": false,
+            "effect": {
+              "version": 1,
+              "kind": "media_stack",
+              "pace": 1,
+              "intensity": 1,
+              "options": {
+                "fontScale": 1,
+                "spread": 1,
+                "stagger": 0.18,
+                "enter": 0.45,
+                "exit": 0.16,
+                "lineWidth": 3,
+                "radius": 18
+              },
+              "binding": {
+                "forText": "封面、目录和笔记三张信息卡，可以分别保存。",
+                "title": "知微见著 · 动效示例",
+                "hero": "信息卡",
+                "source": "text",
+                "labels": [
+                  "目录",
+                  "笔记",
+                  "三张",
+                  "分别",
+                  "保存"
+                ],
+                "notes": [
+                  "封面、目录和笔记三张信息卡",
+                  "可以分别保存"
+                ]
+              }
+            }
+          },
+          {
+            "text": "先找书，再分类，最后放回书架。",
+            "duration": 3,
+            "layout": "center",
+            "layers": [],
+            "transition": "cut",
+            "transitionDuration": 0.2,
+            "accentText": "",
+            "orbitWords": [],
+            "gradient": false,
+            "effect": {
+              "version": 1,
+              "kind": "token_split",
+              "pace": 1,
+              "intensity": 1,
+              "options": {
+                "fontScale": 1,
+                "spread": 1,
+                "stagger": 0.18,
+                "enter": 0.45,
+                "exit": 0.16,
+                "lineWidth": 3,
+                "radius": 18
+              },
+              "binding": {
+                "forText": "先找书，再分类，最后放回书架。",
+                "title": "知微见著 · 动效示例",
+                "hero": "分类",
+                "source": "text",
+                "labels": [
+                  "放回",
+                  "书架"
+                ],
+                "notes": [
+                  "先找书",
+                  "再分类",
+                  "最后放回书架"
+                ]
+              }
+            }
+          },
+          {
+            "text": "核对书名、作者和目录，确保记录对应当前这本书。",
+            "duration": 3,
+            "layout": "center",
+            "layers": [],
+            "transition": "cut",
+            "transitionDuration": 0.2,
+            "accentText": "",
+            "orbitWords": [],
+            "gradient": false,
+            "effect": {
+              "version": 1,
+              "kind": "evidence",
+              "pace": 1,
+              "intensity": 1,
+              "options": {
+                "fontScale": 1,
+                "spread": 1,
+                "stagger": 0.18,
+                "enter": 0.45,
+                "exit": 0.16,
+                "lineWidth": 3,
+                "radius": 18
+              },
+              "binding": {
+                "forText": "核对书名、作者和目录，确保记录对应当前这本书。",
+                "title": "知微见著 · 动效示例",
+                "hero": "书名",
+                "source": "text",
+                "labels": [
+                  "作者",
+                  "目录",
+                  "确保",
+                  "记录"
+                ],
+                "notes": [
+                  "核对书名、作者和目录",
+                  "确保记录对应当前这本书"
+                ]
+              }
+            }
+          },
+          {
+            "text": "整理时记录书名，补充作者，选择分类，再添加笔记。",
+            "duration": 3,
+            "layout": "center",
+            "layers": [],
+            "transition": "cut",
+            "transitionDuration": 0.2,
+            "accentText": "",
+            "orbitWords": [],
+            "gradient": false,
+            "effect": {
+              "version": 1,
+              "kind": "check_grid",
+              "pace": 1,
+              "intensity": 1,
+              "options": {
+                "fontScale": 1,
+                "spread": 1,
+                "stagger": 0.18,
+                "enter": 0.45,
+                "exit": 0.16,
+                "lineWidth": 3,
+                "radius": 18
+              },
+              "binding": {
+                "forText": "整理时记录书名，补充作者，选择分类，再添加笔记。",
+                "title": "知微见著 · 动效示例",
+                "hero": "整理",
+                "source": "text",
+                "labels": [
+                  "记录",
+                  "书名",
+                  "补充",
+                  "作者",
+                  "选择",
+                  "分类"
+                ],
+                "notes": [
+                  "整理时记录书名",
+                  "补充作者",
+                  "选择分类"
+                ]
+              }
+            }
+          },
+          {
+            "text": "书架空间有限，放满后需要重新分区，或移走暂时不用的书。",
+            "duration": 3,
+            "layout": "center",
+            "layers": [],
+            "transition": "cut",
+            "transitionDuration": 0.2,
+            "accentText": "",
+            "orbitWords": [],
+            "gradient": false,
+            "effect": {
+              "version": 1,
+              "kind": "capacity",
+              "pace": 1,
+              "intensity": 1,
+              "options": {
+                "fontScale": 1,
+                "spread": 1,
+                "stagger": 0.18,
+                "enter": 0.45,
+                "exit": 0.16,
+                "lineWidth": 3,
+                "radius": 18
+              },
+              "binding": {
+                "forText": "书架空间有限，放满后需要重新分区，或移走暂时不用的书。",
+                "title": "知微见著 · 动效示例",
+                "hero": "空间有限",
+                "source": "text",
+                "labels": [
+                  "放满"
+                ],
+                "notes": [
+                  "书架空间有限",
+                  "放满后需要重新分区",
+                  "或移走暂时不用的书"
+                ]
+              }
+            }
+          },
+          {
+            "text": "输入书名后，从目录中查找对应记录，再定位书架位置。",
+            "duration": 3,
+            "layout": "center",
+            "layers": [],
+            "transition": "cut",
+            "transitionDuration": 0.2,
+            "accentText": "",
+            "orbitWords": [],
+            "gradient": false,
+            "effect": {
+              "version": 1,
+              "kind": "retrieval",
+              "pace": 1,
+              "intensity": 1,
+              "options": {
+                "fontScale": 1,
+                "spread": 1,
+                "stagger": 0.18,
+                "enter": 0.45,
+                "exit": 0.16,
+                "lineWidth": 3,
+                "radius": 18
+              },
+              "binding": {
+                "forText": "输入书名后，从目录中查找对应记录，再定位书架位置。",
+                "title": "知微见著 · 动效示例",
+                "hero": "书名",
+                "source": "text",
+                "labels": [
+                  "目录",
+                  "查找",
+                  "记录",
+                  "定位",
+                  "书架",
+                  "位置"
+                ],
+                "notes": [
+                  "输入书名后",
+                  "从目录中查找对应记录",
+                  "再定位书架位置"
+                ]
+              }
+            }
+          },
+          {
+            "text": "相近主题的书可以放在相邻区域，方便一起查阅。",
+            "duration": 3,
+            "layout": "center",
+            "layers": [],
+            "transition": "cut",
+            "transitionDuration": 0.2,
+            "accentText": "",
+            "orbitWords": [],
+            "gradient": false,
+            "effect": {
+              "version": 1,
+              "kind": "vector",
+              "pace": 1,
+              "intensity": 1,
+              "options": {
+                "fontScale": 1,
+                "spread": 1,
+                "stagger": 0.18,
+                "enter": 0.45,
+                "exit": 0.16,
+                "lineWidth": 3,
+                "radius": 18
+              },
+              "binding": {
+                "forText": "相近主题的书可以放在相邻区域，方便一起查阅。",
+                "title": "知微见著 · 动效示例",
+                "hero": "主题",
+                "source": "text",
+                "labels": [
+                  "相邻",
+                  "区域",
+                  "一起",
+                  "查阅"
+                ],
+                "notes": [
+                  "相近主题的书可以放在相邻区域",
+                  "方便一起查阅"
+                ]
+              }
+            }
+          },
+          {
+            "text": "常用书放在容易拿取的位置，暂时不用的书放在储藏区。",
+            "duration": 3,
+            "layout": "center",
+            "layers": [],
+            "transition": "cut",
+            "transitionDuration": 0.2,
+            "accentText": "",
+            "orbitWords": [],
+            "gradient": false,
+            "effect": {
+              "version": 1,
+              "kind": "compare",
+              "pace": 1,
+              "intensity": 1,
+              "options": {
+                "fontScale": 1,
+                "spread": 1,
+                "stagger": 0.18,
+                "enter": 0.45,
+                "exit": 0.16,
+                "lineWidth": 3,
+                "radius": 18
+              },
+              "binding": {
+                "forText": "常用书放在容易拿取的位置，暂时不用的书放在储藏区。",
+                "title": "知微见著 · 动效示例",
+                "hero": "常用书",
+                "source": "text",
+                "labels": [
+                  "容易",
+                  "拿取",
+                  "位置",
+                  "储藏"
+                ],
+                "notes": [
+                  "常用书放在容易拿取的位置",
+                  "暂时不用的书放在储藏区"
+                ]
+              }
+            }
+          },
+          {
+            "text": "先清点书籍，再分出类别，最后安排位置。",
+            "duration": 3,
+            "layout": "center",
+            "layers": [],
+            "transition": "cut",
+            "transitionDuration": 0.2,
+            "accentText": "",
+            "orbitWords": [],
+            "gradient": false,
+            "effect": {
+              "version": 1,
+              "kind": "vertical_steps",
+              "pace": 1,
+              "intensity": 1,
+              "options": {
+                "fontScale": 1,
+                "spread": 1,
+                "stagger": 0.18,
+                "enter": 0.45,
+                "exit": 0.16,
+                "lineWidth": 3,
+                "radius": 18
+              },
+              "binding": {
+                "forText": "先清点书籍，再分出类别，最后安排位置。",
+                "title": "知微见著 · 动效示例",
+                "hero": "书籍",
+                "source": "text",
+                "labels": [
+                  "类别",
+                  "安排",
+                  "位置"
+                ],
+                "notes": [
+                  "先清点书籍",
+                  "再分出类别",
+                  "最后安排位置"
+                ]
+              }
+            }
+          },
+          {
+            "text": "一份图书记录连接书名、作者、分类和阅读笔记。",
+            "duration": 3,
+            "layout": "center",
+            "layers": [],
+            "transition": "cut",
+            "transitionDuration": 0.2,
+            "accentText": "",
+            "orbitWords": [],
+            "gradient": false,
+            "effect": {
+              "version": 1,
+              "kind": "hub",
+              "pace": 1,
+              "intensity": 1,
+              "options": {
+                "fontScale": 1,
+                "spread": 1,
+                "stagger": 0.18,
+                "enter": 0.45,
+                "exit": 0.16,
+                "lineWidth": 3,
+                "radius": 18
+              },
+              "binding": {
+                "forText": "一份图书记录连接书名、作者、分类和阅读笔记。",
+                "title": "知微见著 · 动效示例",
+                "hero": "图书记录",
+                "source": "text",
+                "labels": [
+                  "连接",
+                  "书名",
+                  "作者",
+                  "分类",
+                  "阅读"
+                ],
+                "notes": [
+                  "一份图书记录连接书名、作者、分类和阅读笔记"
+                ]
+              }
+            }
+          },
+          {
+            "text": "把书名、作者、分类和目录归入图书信息这一组。",
+            "duration": 3,
+            "layout": "center",
+            "layers": [],
+            "transition": "cut",
+            "transitionDuration": 0.2,
+            "accentText": "",
+            "orbitWords": [],
+            "gradient": false,
+            "effect": {
+              "version": 1,
+              "kind": "bracket",
+              "pace": 1,
+              "intensity": 1,
+              "options": {
+                "fontScale": 1,
+                "spread": 1,
+                "stagger": 0.18,
+                "enter": 0.45,
+                "exit": 0.16,
+                "lineWidth": 3,
+                "radius": 18
+              },
+              "binding": {
+                "forText": "把书名、作者、分类和目录归入图书信息这一组。",
+                "title": "知微见著 · 动效示例",
+                "hero": "图书信息",
+                "source": "text",
+                "labels": [
+                  "作者",
+                  "分类",
+                  "目录",
+                  "归入"
+                ],
+                "notes": [
+                  "把书名、作者、分类和目录归入图书信息这一组"
+                ]
+              }
+            }
+          },
+          {
+            "text": "整理的目标是方便查找，分类、标签和归位共同服务这个目标。",
+            "duration": 3,
+            "layout": "center",
+            "layers": [],
+            "transition": "cut",
+            "transitionDuration": 0.2,
+            "accentText": "",
+            "orbitWords": [],
+            "gradient": false,
+            "effect": {
+              "version": 1,
+              "kind": "goal_ring",
+              "pace": 1,
+              "intensity": 1,
+              "options": {
+                "fontScale": 1,
+                "spread": 1,
+                "stagger": 0.18,
+                "enter": 0.45,
+                "exit": 0.16,
+                "lineWidth": 3,
+                "radius": 18
+              },
+              "binding": {
+                "forText": "整理的目标是方便查找，分类、标签和归位共同服务这个目标。",
+                "title": "知微见著 · 动效示例",
+                "hero": "方便查找",
+                "source": "text",
+                "labels": [
+                  "目标",
+                  "分类",
+                  "标签",
+                  "归位",
+                  "服务"
+                ],
+                "notes": [
+                  "整理的目标是方便查找",
+                  "分类、标签和归位共同服务这个目标"
+                ]
+              }
+            }
+          },
+          {
+            "text": "如果书籍经常使用，就放到常用区；否则放到储藏区。",
+            "duration": 3,
+            "layout": "center",
+            "layers": [],
+            "transition": "cut",
+            "transitionDuration": 0.2,
+            "accentText": "",
+            "orbitWords": [],
+            "gradient": false,
+            "effect": {
+              "version": 1,
+              "kind": "branch",
+              "pace": 1,
+              "intensity": 1,
+              "options": {
+                "fontScale": 1,
+                "spread": 1,
+                "stagger": 0.18,
+                "enter": 0.45,
+                "exit": 0.16,
+                "lineWidth": 3,
+                "radius": 18
+              },
+              "binding": {
+                "forText": "如果书籍经常使用，就放到常用区；否则放到储藏区。",
+                "title": "知微见著 · 动效示例",
+                "hero": "常用区",
+                "source": "text",
+                "labels": [
+                  "书籍",
+                  "经常",
+                  "使用",
+                  "储藏"
+                ],
+                "notes": [
+                  "如果书籍经常使用",
+                  "就放到常用区",
+                  "否则放到储藏区"
+                ]
+              }
+            }
+          },
+          {
+            "text": "固定分类按预设目录排列，临时分类按当前阅读任务调整。",
+            "duration": 3,
+            "layout": "center",
+            "layers": [],
+            "transition": "cut",
+            "transitionDuration": 0.2,
+            "accentText": "",
+            "orbitWords": [],
+            "gradient": false,
+            "effect": {
+              "version": 1,
+              "kind": "path_compare",
+              "pace": 1,
+              "intensity": 1,
+              "options": {
+                "fontScale": 1,
+                "spread": 1,
+                "stagger": 0.18,
+                "enter": 0.45,
+                "exit": 0.16,
+                "lineWidth": 3,
+                "radius": 18
+              },
+              "binding": {
+                "forText": "固定分类按预设目录排列，临时分类按当前阅读任务调整。",
+                "title": "知微见著 · 动效示例",
+                "hero": "固定分类",
+                "source": "text",
+                "labels": [
+                  "目录",
+                  "排列",
+                  "临时",
+                  "阅读",
+                  "任务"
+                ],
+                "notes": [
+                  "固定分类按预设目录排列",
+                  "临时分类按当前阅读任务调整"
+                ]
+              }
+            }
+          },
+          {
+            "text": "左页记录书籍信息，右页记录阅读中产生的笔记。",
+            "duration": 3,
+            "layout": "center",
+            "layers": [],
+            "transition": "cut",
+            "transitionDuration": 0.2,
+            "accentText": "",
+            "orbitWords": [],
+            "gradient": false,
+            "effect": {
+              "version": 1,
+              "kind": "book",
+              "pace": 1,
+              "intensity": 1,
+              "options": {
+                "fontScale": 1,
+                "spread": 1,
+                "stagger": 0.18,
+                "enter": 0.45,
+                "exit": 0.16,
+                "lineWidth": 3,
+                "radius": 18
+              },
+              "binding": {
+                "forText": "左页记录书籍信息，右页记录阅读中产生的笔记。",
+                "title": "知微见著 · 动效示例",
+                "hero": "阅读",
+                "source": "text",
+                "labels": [
+                  "书籍",
+                  "信息",
+                  "产生",
+                  "笔记"
+                ],
+                "notes": [
+                  "左页记录书籍信息",
+                  "右页记录阅读中产生的笔记"
+                ]
+              }
+            }
+          },
+          {
+            "text": "一个图书文件夹包含封面、目录和阅读笔记。",
+            "duration": 3,
+            "layout": "center",
+            "layers": [],
+            "transition": "cut",
+            "transitionDuration": 0.2,
+            "accentText": "",
+            "orbitWords": [],
+            "gradient": false,
+            "effect": {
+              "version": 1,
+              "kind": "asset_folder",
+              "pace": 1,
+              "intensity": 1,
+              "options": {
+                "fontScale": 1,
+                "spread": 1,
+                "stagger": 0.18,
+                "enter": 0.45,
+                "exit": 0.16,
+                "lineWidth": 3,
+                "radius": 18
+              },
+              "binding": {
+                "forText": "一个图书文件夹包含封面、目录和阅读笔记。",
+                "title": "知微见著 · 动效示例",
+                "hero": "图书文件夹",
+                "source": "text",
+                "labels": [
+                  "封面",
+                  "目录",
+                  "阅读",
+                  "笔记"
+                ],
+                "notes": [
+                  "一个图书文件夹包含封面、目录和阅读笔记"
+                ]
+              }
+            }
+          },
+          {
+            "text": "先显示图书摘要，需要细节时再展开章节目录。",
+            "duration": 3,
+            "layout": "center",
+            "layers": [],
+            "transition": "cut",
+            "transitionDuration": 0.2,
+            "accentText": "",
+            "orbitWords": [],
+            "gradient": false,
+            "effect": {
+              "version": 1,
+              "kind": "progressive",
+              "pace": 1,
+              "intensity": 1,
+              "options": {
+                "fontScale": 1,
+                "spread": 1,
+                "stagger": 0.18,
+                "enter": 0.45,
+                "exit": 0.16,
+                "lineWidth": 3,
+                "radius": 18
+              },
+              "binding": {
+                "forText": "先显示图书摘要，需要细节时再展开章节目录。",
+                "title": "知微见著 · 动效示例",
+                "hero": "图书摘要",
+                "source": "text",
+                "labels": [
+                  "细节",
+                  "展开",
+                  "章节",
+                  "目录"
+                ],
+                "notes": [
+                  "先显示图书摘要",
+                  "需要细节时再展开章节目录"
+                ]
+              }
+            }
+          },
+          {
+            "text": "书名、作者和分类三个入口，都可以连接到同一条图书记录。",
+            "duration": 3,
+            "layout": "center",
+            "layers": [],
+            "transition": "cut",
+            "transitionDuration": 0.2,
+            "accentText": "",
+            "orbitWords": [],
+            "gradient": false,
+            "effect": {
+              "version": 1,
+              "kind": "ports",
+              "pace": 1,
+              "intensity": 1,
+              "options": {
+                "fontScale": 1,
+                "spread": 1,
+                "stagger": 0.18,
+                "enter": 0.45,
+                "exit": 0.16,
+                "lineWidth": 3,
+                "radius": 18
+              },
+              "binding": {
+                "forText": "书名、作者和分类三个入口，都可以连接到同一条图书记录。",
+                "title": "知微见著 · 动效示例",
+                "hero": "图书记录",
+                "source": "text",
+                "labels": [
+                  "作者",
+                  "分类",
+                  "入口",
+                  "连接"
+                ],
+                "notes": [
+                  "书名、作者和分类三个入口",
+                  "都可以连接到同一条图书记录"
+                ]
+              }
+            }
+          },
+          {
+            "text": "先收集所有笔记，再筛选与当前主题有关的内容，最后保留重点。",
+            "duration": 3,
+            "layout": "center",
+            "layers": [],
+            "transition": "cut",
+            "transitionDuration": 0.2,
+            "accentText": "",
+            "orbitWords": [],
+            "gradient": false,
+            "effect": {
+              "version": 1,
+              "kind": "funnel",
+              "pace": 1,
+              "intensity": 1,
+              "options": {
+                "fontScale": 1,
+                "spread": 1,
+                "stagger": 0.18,
+                "enter": 0.45,
+                "exit": 0.16,
+                "lineWidth": 3,
+                "radius": 18
+              },
+              "binding": {
+                "forText": "先收集所有笔记，再筛选与当前主题有关的内容，最后保留重点。",
+                "title": "知微见著 · 动效示例",
+                "hero": "保留重点",
+                "source": "text",
+                "labels": [
+                  "笔记",
+                  "筛选",
+                  "主题",
+                  "有关",
+                  "内容"
+                ],
+                "notes": [
+                  "先收集所有笔记",
+                  "再筛选与当前主题有关的内容",
+                  "最后保留重点"
+                ]
+              }
+            }
+          },
+          {
+            "text": "把书名、分类和重要笔记收拢保存，方便下一次查阅。",
+            "duration": 3,
+            "layout": "center",
+            "layers": [],
+            "transition": "cut",
+            "transitionDuration": 0.2,
+            "accentText": "",
+            "orbitWords": [],
+            "gradient": false,
+            "effect": {
+              "version": 1,
+              "kind": "memory",
+              "pace": 1,
+              "intensity": 1,
+              "options": {
+                "fontScale": 1,
+                "spread": 1,
+                "stagger": 0.18,
+                "enter": 0.45,
+                "exit": 0.16,
+                "lineWidth": 3,
+                "radius": 18
+              },
+              "binding": {
+                "forText": "把书名、分类和重要笔记收拢保存，方便下一次查阅。",
+                "title": "知微见著 · 动效示例",
+                "hero": "重要笔记",
+                "source": "text",
+                "labels": [
+                  "分类",
+                  "保存",
+                  "一次",
+                  "查阅"
+                ],
+                "notes": [
+                  "把书名、分类和重要笔记收拢保存",
+                  "方便下一次查阅"
+                ]
+              }
+            }
+          },
+          {
+            "text": "图书整理围绕分类、位置和标签展开，每项内容都有明确范围。",
+            "duration": 3,
+            "layout": "center",
+            "layers": [],
+            "transition": "cut",
+            "transitionDuration": 0.2,
+            "accentText": "",
+            "orbitWords": [],
+            "gradient": false,
+            "effect": {
+              "version": 1,
+              "kind": "boundary",
+              "pace": 1,
+              "intensity": 1,
+              "options": {
+                "fontScale": 1,
+                "spread": 1,
+                "stagger": 0.18,
+                "enter": 0.45,
+                "exit": 0.16,
+                "lineWidth": 3,
+                "radius": 18
+              },
+              "binding": {
+                "forText": "图书整理围绕分类、位置和标签展开，每项内容都有明确范围。",
+                "title": "知微见著 · 动效示例",
+                "hero": "图书整理",
+                "source": "text",
+                "labels": [
+                  "围绕",
+                  "分类",
+                  "位置",
+                  "标签",
+                  "展开"
+                ],
+                "notes": [
+                  "图书整理围绕分类、位置和标签展开",
+                  "每项内容都有明确范围"
+                ]
+              }
+            }
+          },
+          {
+            "text": "整理一组书后检查标签，如果标签不符就修改，再检查归位结果。",
+            "duration": 3,
+            "layout": "center",
+            "layers": [],
+            "transition": "cut",
+            "transitionDuration": 0.2,
+            "accentText": "",
+            "orbitWords": [],
+            "gradient": false,
+            "effect": {
+              "version": 1,
+              "kind": "loop",
+              "pace": 1,
+              "intensity": 1,
+              "options": {
+                "fontScale": 1,
+                "spread": 1,
+                "stagger": 0.18,
+                "enter": 0.45,
+                "exit": 0.16,
+                "lineWidth": 3,
+                "radius": 18
+              },
+              "binding": {
+                "forText": "整理一组书后检查标签，如果标签不符就修改，再检查归位结果。",
+                "title": "知微见著 · 动效示例",
+                "hero": "检查",
+                "source": "text",
+                "labels": [
+                  "标签",
+                  "不符",
+                  "修改",
+                  "归位"
+                ],
+                "notes": [
+                  "整理一组书后检查标签",
+                  "如果标签不符就修改",
+                  "再检查归位结果"
+                ]
+              }
+            }
+          },
+          {
+            "text": "书名用于识别图书，分类用于分组，位置用于定位。",
+            "duration": 3,
+            "layout": "center",
+            "layers": [],
+            "transition": "cut",
+            "transitionDuration": 0.2,
+            "accentText": "",
+            "orbitWords": [],
+            "gradient": false,
+            "effect": {
+              "version": 1,
+              "kind": "summary_table",
+              "pace": 1,
+              "intensity": 1,
+              "options": {
+                "fontScale": 1,
+                "spread": 1,
+                "stagger": 0.18,
+                "enter": 0.45,
+                "exit": 0.16,
+                "lineWidth": 3,
+                "radius": 18
+              },
+              "binding": {
+                "forText": "书名用于识别图书，分类用于分组，位置用于定位。",
+                "title": "知微见著 · 动效示例",
+                "hero": "书名",
+                "source": "text",
+                "labels": [
+                  "识别",
+                  "图书",
+                  "分类",
+                  "分组",
+                  "位置",
+                  "定位"
+                ],
+                "notes": [
+                  "书名用于识别图书",
+                  "分类用于分组",
+                  "位置用于定位"
+                ]
+              }
+            }
+          },
+          {
+            "text": "清点记录负责数量，分类记录负责主题，位置记录负责归位。",
+            "duration": 3,
+            "layout": "center",
+            "layers": [],
+            "transition": "cut",
+            "transitionDuration": 0.2,
+            "accentText": "",
+            "orbitWords": [],
+            "gradient": false,
+            "effect": {
+              "version": 1,
+              "kind": "delegation",
+              "pace": 1,
+              "intensity": 1,
+              "options": {
+                "fontScale": 1,
+                "spread": 1,
+                "stagger": 0.18,
+                "enter": 0.45,
+                "exit": 0.16,
+                "lineWidth": 3,
+                "radius": 18
+              },
+              "binding": {
+                "forText": "清点记录负责数量，分类记录负责主题，位置记录负责归位。",
+                "title": "知微见著 · 动效示例",
+                "hero": "归位",
+                "source": "text",
+                "labels": [
+                  "负责",
+                  "数量",
+                  "分类",
+                  "主题",
+                  "位置"
+                ],
+                "notes": [
+                  "清点记录负责数量",
+                  "分类记录负责主题",
+                  "位置记录负责归位"
+                ]
+              }
+            }
+          },
+          {
+            "text": "目录连接书名、分类、作者和笔记，各项信息围绕图书记录协作。",
+            "duration": 3,
+            "layout": "center",
+            "layers": [],
+            "transition": "cut",
+            "transitionDuration": 0.2,
+            "accentText": "",
+            "orbitWords": [],
+            "gradient": false,
+            "effect": {
+              "version": 1,
+              "kind": "system_network",
+              "pace": 1,
+              "intensity": 1,
+              "options": {
+                "fontScale": 1,
+                "spread": 1,
+                "stagger": 0.18,
+                "enter": 0.45,
+                "exit": 0.16,
+                "lineWidth": 3,
+                "radius": 18
+              },
+              "binding": {
+                "forText": "目录连接书名、分类、作者和笔记，各项信息围绕图书记录协作。",
+                "title": "知微见著 · 动效示例",
+                "hero": "图书记录",
+                "source": "text",
+                "labels": [
+                  "连接",
+                  "书名",
+                  "分类",
+                  "作者",
+                  "笔记",
+                  "信息"
+                ],
+                "notes": [
+                  "目录连接书名、分类、作者和笔记",
+                  "各项信息围绕图书记录协作"
+                ]
+              }
+            }
+          },
+          {
+            "text": "笔记要保留原文出处，也要区分摘录和自己的理解。",
+            "duration": 3,
+            "layout": "center",
+            "layers": [],
+            "transition": "cut",
+            "transitionDuration": 0.2,
+            "accentText": "",
+            "orbitWords": [],
+            "gradient": false,
+            "effect": {
+              "version": 1,
+              "kind": "quote_paper",
+              "pace": 1,
+              "intensity": 1,
+              "options": {
+                "fontScale": 1,
+                "spread": 1,
+                "stagger": 0.18,
+                "enter": 0.45,
+                "exit": 0.16,
+                "lineWidth": 3,
+                "radius": 18
+              },
+              "binding": {
+                "forText": "笔记要保留原文出处，也要区分摘录和自己的理解。",
+                "title": "知微见著 · 动效示例",
+                "hero": "原文出处",
+                "source": "text",
+                "labels": [
+                  "保留",
+                  "也要",
+                  "区分",
+                  "摘录",
+                  "自己"
+                ],
+                "notes": [
+                  "笔记要保留原文出处",
+                  "也要区分摘录和自己的理解"
+                ]
+              }
+            }
+          }
+        ],
+        "fps": 30,
+        "visualMode": "auto",
+        "production": {
+          "artDirection": "follow",
+          "soundEffects": "off",
+          "duckMusic": false
+        }
+      }
+    }
+  ],
+  "name": "知微见著",
+  "updatedAt": "2026-11-30T12:50:17.525Z"
+}

@@ -1,0 +1,154 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "epictetus-5",
+      "title": "手册",
+      "author": "爱比克泰德",
+      "chapter": "第5章",
+      "original": "5.1 Men are disturbed not by the things which happen, but by the opinions about the things: for example, death is nothing terrible, for if it were, it would have seemed so to Socrates; for the opinion about death, that it is terrible, is the terrible thing. When then we are impeded or disturbed or grieved, let us never blame others, but ourselves, that is, our opinions. It is the act of an ill- instructed man to blame others for his own bad condition; it is the act of one who has begun to be instructed, to lay the blame on himself; and of one whose instruction is completed, neither to blame another, nor himself.",
+      "interpretation": "判断参与塑造困扰；同章后半段以既不归咎别人也不归咎自己结束。",
+      "tags": [
+        "自我否定",
+        "评价",
+        "消极",
+        "积极",
+        "清醒",
+        "意义",
+        "尴尬",
+        "判断"
+      ],
+      "limits": "不能推论一切痛苦都是个人想法造成；不能将其等同心理学诊断。",
+      "repository": "https://github.com/jtauber/enchiridion",
+      "commit": "308330bd21abec1bce322cf8e955e4ea79f63777",
+      "edition": "George Long 英译；中文解释为工作台转述"
+    },
+    {
+      "id": "analects-1-4",
+      "title": "论语",
+      "author": "曾子",
+      "chapter": "学而1.4",
+      "original": "** 1 《學而篇第一》\n1.1子曰：\n「學而時習之，\n不亦說乎？\n有朋自遠方來，\n不亦樂乎？\n人不知而不慍，\n不亦君子乎？」\n1.2有子曰：\n「其為人也孝弟，而好犯上者，\n鮮矣；\n不好犯上，而好作亂者，\n未之有也。\n君子務本，\n本立而道生。\n孝弟也者，\n其為人之本與！」\n1.3子曰：\n「巧言令色，\n鮮矣仁！」\n1.4曾子曰：\n「吾日三省吾身：\n為人謀而不忠乎？\n與朋友交而不信乎？\n傳不習乎？」",
+      "interpretation": "省察落在为人谋、与朋友交、传习等具体行为上。",
+      "tags": [
+        "自省",
+        "反思",
+        "学习",
+        "努力",
+        "自律",
+        "成长",
+        "失败",
+        "自我否定"
+      ],
+      "limits": "从具体行为省察延伸到不全盘否定自我是现代应用，原文没有提出心理治疗理论。",
+      "repository": "https://github.com/kanripo/KR1h0004",
+      "commit": "89b65734d4386e2478179c77741a968bfc627abb",
+      "edition": "所下载汉籍原文；保留繁体"
+    },
+    {
+      "id": "laozi-33",
+      "title": "老子",
+      "author": "老子",
+      "chapter": "第33章",
+      "original": "** 33 第三十三章\n知人者、智，\n自知者、明。\n勝人者、有力，\n自勝者、強。\n知足者、富，\n強行者、有志；\n不失其所者、久，\n死而不亡者、壽。",
+      "interpretation": "自知、自胜、知足等在同章讨论。",
+      "tags": [
+        "自知",
+        "比较",
+        "竞争",
+        "成功",
+        "成长",
+        "满足",
+        "自律"
+      ],
+      "limits": "不能简化成不努力、不竞争或任何成功保证。",
+      "repository": "https://github.com/kanripo/KR5c0057",
+      "commit": "8f585085ff4ef2580eeb0f4376a763a62bcc7a95",
+      "edition": "所下载汉籍原文；保留繁体"
+    },
+    {
+      "id": "laozi-44",
+      "title": "老子",
+      "author": "老子",
+      "chapter": "第44章",
+      "original": "** 44 第四十四章\n名與身\n孰親？\n身與貨\n孰多？\n得與亡\n孰病？\n是故甚愛\n必大費，\n多藏\n必厚亡。\n故知足\n不辱，\n知止\n不殆，\n可以長久。",
+      "interpretation": "把名声、身体、财货和得失并置发问，提出知足、知止。",
+      "tags": [
+        "价值",
+        "意义",
+        "成果",
+        "忙碌",
+        "成功",
+        "名声",
+        "证明自己",
+        "得失"
+      ],
+      "limits": "反思评价尺度属于本文应用；不可断言原文否定全部成就与追求。",
+      "repository": "https://github.com/kanripo/KR5c0057",
+      "commit": "8f585085ff4ef2580eeb0f4376a763a62bcc7a95",
+      "edition": "所下载汉籍原文；保留繁体"
+    },
+    {
+      "id": "zhuangzi-xiaoyao",
+      "title": "庄子",
+      "author": "庄子",
+      "chapter": "逍遥游·宋荣子段落",
+      "original": "故夫知效一官，\n行比一鄉，\n德合一君，\n而徵一國者，\n其自視也亦若此矣。\n而宋榮子猶然笑之。\n且舉世而譽之\n而不加勸，\n舉世而非之\n而不加沮，\n定乎內外之分，\n辯乎榮辱之竟\n斯已矣。\n彼其於世未數數然也。\n雖然，\n猶有未樹也。\n夫列子御風而行，\n泠然善也，\n旬有五日而後反。\n彼於致福者，\n未數數然也。\n此雖免乎行，\n猶有所待者也。\n若夫乘天地之正，\n而御六氣之辯，\n以遊無窮者，\n彼且惡乎待哉！\n故曰：\n至人無己，\n神人無功，\n聖人無名。",
+      "interpretation": "宋荣子面对举世赞誉与批评保持自身尺度；随后仍说他有所未达。",
+      "tags": [
+        "认可",
+        "眼光",
+        "他人",
+        "评价",
+        "尴尬",
+        "自由",
+        "证明自己"
+      ],
+      "limits": "不能把宋荣子直接写成全篇最高境界，不能截掉后文的递进。",
+      "repository": "https://github.com/kanripo/KR5c0126",
+      "commit": "abb9cd323dfd9520894b56b3b8ba2ec0ea50554f",
+      "edition": "所下载汉籍原文；保留繁体"
+    },
+    {
+      "id": "zhuangzi-qiwulun",
+      "title": "庄子",
+      "author": "庄子",
+      "chapter": "齐物论·成心段落",
+      "original": "夫隨其成心而師之，\n誰獨且無師乎？\n奚必知代而心自取者\n有之？\n愚者與有焉。\n未成乎心\n而有是非，\n是今日適越\n而昔至也。\n是以無有為有。\n無有為有，\n雖有神禹，\n且不能知，\n吾獨且柰何哉！",
+      "interpretation": "以成心为师参与是非判断，可作为反思既定立场的线索。",
+      "tags": [
+        "成见",
+        "偏见",
+        "立场",
+        "判断",
+        "认知",
+        "人工智能",
+        "AI",
+        "理解"
+      ],
+      "limits": "成心不能直接等同现代认知偏差；不能用古文证明AI机制或所有观点一样正确。",
+      "repository": "https://github.com/kanripo/KR5c0126",
+      "commit": "abb9cd323dfd9520894b56b3b8ba2ec0ea50554f",
+      "edition": "所下载汉籍原文；保留繁体"
+    },
+    {
+      "id": "meditations-8",
+      "title": "沉思录",
+      "author": "马可·奥勒留",
+      "chapter": "第8卷·外在事物与判断段首",
+      "original": "If thou art pained by any external thing, it is not this thing that disturbs thee, but thy own judgement about it. And it is in thy power to wipe out this judgement now.",
+      "interpretation": "在外在事物与自身判断之间作区分。",
+      "tags": [
+        "自我评价",
+        "否定",
+        "困扰",
+        "烦恼",
+        "判断"
+      ],
+      "limits": "此处只有段首摘录；判断只是讨论视角，不能排除现实环境因素。",
+      "repository": "https://github.com/standardebooks/marcus-aurelius_meditations_george-long",
+      "commit": "35f00fda240d7f06102e8f0617df99d11d69f4f2",
+      "edition": "George Long 英译；中文解释为工作台转述"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+Self-Refine adaptation
+
+Upstream repository https://github.com/madaan/self-refine
+Revision 9a206d41e5d2d0c241bb441f41eeadb945afaa55
+License Apache-2.0, retained in LICENSE in this directory.
+Downloaded source .workbuddy/vendor/self-refine
+
+script-refinement.mjs adapts the INIT / FEEDBACK / ITERATE control flow in src/commongen/run.py and the actionable feedback/history approach in feedback.py and task_iterate.py. The browser implementation uses the existing WorkBuddy model interface. Chinese script prompts, content checks and lossless storyboard splitting were added for this application. Model review is based on model knowledge and does not perform external fact verification.

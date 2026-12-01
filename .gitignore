@@ -1,0 +1,16 @@
+node_modules/
+.env
+.env.local
+.env.*.local
+!.env.example
+.runtime/
+.workbuddy/
+__pycache__/
+*.log
+assets/workbench/data/projects/
+assets/workbench/data/render-jobs/
+assets/workbench/data/speech-jobs/
+assets/workbench/video-template/public/assets/*
+assets/workbench/video-template/out/*
+!assets/workbench/video-template/out/preview.mp4
+!assets/workbench/video-template/out/last-render.json

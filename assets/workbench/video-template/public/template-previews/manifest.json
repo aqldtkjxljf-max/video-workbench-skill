@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "templates": [
+    {
+      "id": "5fb81136-6906-4fc1-bf59-0a1ec5302fbf",
+      "name": "星河纪事",
+      "description": "深蓝星空 · 年代叙事 · 点阵文字与空间网络",
+      "seconds": 10,
+      "width": 960,
+      "height": 540,
+      "version": 1,
+      "video": "video-template/public/template-previews/5fb81136-6906-4fc1-bf59-0a1ec5302fbf.mp4",
+      "poster": "video-template/public/template-previews/5fb81136-6906-4fc1-bf59-0a1ec5302fbf.jpg",
+      "kind": "rendered-style-preview"
+    },
+    {
+      "id": "1d85d938-7b61-43a4-973e-35fab2f4a017",
+      "name": "字有锋芒",
+      "description": "黑底大字 · 词语接力与快节奏文字运动",
+      "seconds": 10,
+      "width": 960,
+      "height": 540,
+      "version": 1,
+      "video": "video-template/public/template-previews/1d85d938-7b61-43a4-973e-35fab2f4a017.mp4",
+      "poster": "video-template/public/template-previews/1d85d938-7b61-43a4-973e-35fab2f4a017.jpg",
+      "kind": "rendered-style-preview"
+    },
+    {
+      "id": "64da6e00-1adb-4a0d-b615-024ccc4b7835",
+      "name": "纸上知行",
+      "description": "米白纸面 · 翻页、折角与手绘便签",
+      "seconds": 10,
+      "width": 960,
+      "height": 540,
+      "version": 1,
+      "video": "video-template/public/template-previews/64da6e00-1adb-4a0d-b615-024ccc4b7835.mp4",
+      "poster": "video-template/public/template-previews/64da6e00-1adb-4a0d-b615-024ccc4b7835.jpg",
+      "kind": "rendered-style-preview"
+    },
+    {
+      "id": "9a940708-2116-4457-83a7-c6786ce7b2bd",
+      "name": "星尘万象",
+      "description": "深蓝星尘 · 光束、编码与信息流",
+      "seconds": 10,
+      "width": 960,
+      "height": 540,
+      "version": 1,
+      "video": "video-template/public/template-previews/9a940708-2116-4457-83a7-c6786ce7b2bd.mp4",
+      "poster": "video-template/public/template-previews/9a940708-2116-4457-83a7-c6786ce7b2bd.jpg",
+      "kind": "rendered-style-preview"
+    },
+    {
+      "id": "fbc58d04-99a5-4e8e-ba30-dc779bb118b7",
+      "name": "鎏光生长",
+      "description": "暖黑金光 · 宋体留白 · 积累与转折",
+      "seconds": 10,
+      "width": 960,
+      "height": 540,
+      "version": 1,
+      "video": "video-template/public/template-previews/fbc58d04-99a5-4e8e-ba30-dc779bb118b7.mp4",
+      "poster": "video-template/public/template-previews/fbc58d04-99a5-4e8e-ba30-dc779bb118b7.jpg",
+      "kind": "rendered-style-preview"
+    },
+    {
+      "id": "0cb89cd0-ee05-4cf1-92f7-48c15ce29418",
+      "name": "弦外之理",
+      "description": "黑底琥珀 · 波形、旋转与结构图解",
+      "seconds": 10,
+      "width": 960,
+      "height": 540,
+      "version": 1,
+      "video": "video-template/public/template-previews/0cb89cd0-ee05-4cf1-92f7-48c15ce29418.mp4",
+      "poster": "video-template/public/template-previews/0cb89cd0-ee05-4cf1-92f7-48c15ce29418.jpg",
+      "kind": "rendered-style-preview"
+    },
+    {
+      "id": "2993cff7-7d9d-4178-abac-e6c036400adc",
+      "name": "知微见著",
+      "description": "深色蓝白 · 分层卡片、流程与关系讲解",
+      "seconds": 10,
+      "width": 960,
+      "height": 540,
+      "version": 1,
+      "video": "video-template/public/template-previews/2993cff7-7d9d-4178-abac-e6c036400adc.mp4",
+      "poster": "video-template/public/template-previews/2993cff7-7d9d-4178-abac-e6c036400adc.jpg",
+      "kind": "rendered-style-preview"
+    }
+  ]
+}

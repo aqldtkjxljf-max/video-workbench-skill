@@ -1,0 +1,318 @@
+{
+  "id": "64da6e00-1adb-4a0d-b615-024ccc4b7835",
+  "versions": [
+    {
+      "name": "纸上知行",
+      "createdAt": "2026-11-30T13:00:45.687Z",
+      "content": {
+        "title": "纸上知行 · 动效示例",
+        "ratio": "16:9",
+        "background": "#f3ede4",
+        "textColor": "#1d1915",
+        "accent": "#b85134",
+        "audioVolume": 1,
+        "motionPack": {
+          "group": "人生教程·纸感",
+          "autoSelect": true,
+          "kinds": [
+            "paper_hook",
+            "paper_lines",
+            "eye_close",
+            "pose_shift",
+            "paper_note",
+            "paper_stamp",
+            "paper_end",
+            "paper_wipe"
+          ],
+          "version": 1,
+          "sourceStudy": "reference-expansion",
+          "notes": "生成新话题时重提取内容，旧截图不自动沿用。",
+          "recipes": [
+            "paper_page",
+            "paper_fold",
+            "paper_letters",
+            "paper_stamp",
+            "paper_spotlight",
+            "paper_underline",
+            "paper_relay",
+            "paper_bracket",
+            "paper_quote",
+            "paper_steps",
+            "paper_timeline",
+            "paper_conveyor",
+            "paper_stack",
+            "paper_fan",
+            "paper_peel",
+            "paper_split",
+            "paper_balance",
+            "paper_flip",
+            "paper_radial",
+            "paper_network",
+            "paper_orbit",
+            "paper_sieve",
+            "paper_funnel",
+            "paper_scanner",
+            "paper_lens",
+            "paper_gather",
+            "paper_drawer",
+            "paper_nested",
+            "paper_gate",
+            "paper_return"
+          ],
+          "recipeVersion": 1
+        },
+        "scenes": [
+          {
+            "text": "一个问题，怎样带出新的理解？",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "paper_page",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "从一个细节，观察整个过程。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "paper_fold",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "复杂知识，也能讲得清楚。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "paper_letters",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "回到问题，重新理解整体。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "paper_stamp",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "理解结构，需要抓住关键联系。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "paper_spotlight",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "重要的变化，往往藏在细节中。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "paper_underline",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "先观察细节，再理解整体。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "paper_relay",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "边界决定了讨论的范围。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "paper_bracket",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "理解的起点，是提出清楚的问题。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "paper_quote",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "先收集资料，再核对来源，最后整理结果。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "paper_steps",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "首先记录问题，随后尝试，最后回顾。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "paper_timeline",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "材料进入流程，经过检查，形成结果。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "paper_conveyor",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "整体包含材料、结构和联系。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "paper_stack",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "资料分别来自书籍、文章和记录。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "paper_fan",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "拆开外层，才能观察内部的联系。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "paper_peel",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "相比堆放，分类更方便查找。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "paper_split",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "效率与准确，都需要认真考虑。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "paper_balance",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "从零散记录，转为清楚的分类。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "paper_flip",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "中心概念连接材料、方法与目标。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "paper_radial",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "材料之间相互连接，形成结构。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "paper_network",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "观察、尝试与反馈，组成循环。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "paper_orbit",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "剔除重复资料，保留可查证的内容。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "paper_sieve",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "筛选相关材料，保留需要的部分。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "paper_funnel",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "先查找目录，再核对资料来源。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "paper_scanner",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "放大一个细节，检查其中的联系。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "paper_lens",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "把零散记录收集起来，再统一整理。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "paper_gather",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "将查证过的资料归档，方便下次查找。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "paper_drawer",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "整体包含部分，部分仍有自己的边界。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "paper_nested",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "如果标签准确，就保留，否则重新检查。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "paper_gate",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "回到起点，让下一次行动更清楚。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "paper_return",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          }
+        ],
+        "fps": 30,
+        "visualMode": "auto",
+        "production": {
+          "artDirection": "follow",
+          "soundEffects": "off",
+          "duckMusic": false
+        }
+      }
+    }
+  ],
+  "name": "纸上知行",
+  "updatedAt": "2026-11-30T13:00:45.687Z"
+}

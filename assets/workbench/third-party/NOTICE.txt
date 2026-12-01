@@ -1,0 +1,8 @@
+Selected upstream sources for the local video workbench.
+Huashu Art Motion: MIT, copyright retained in huashu-art-motion/LICENSE.
+Knowledge Explainer: MIT, copyright retained in knowledge-explainer/LICENSE.
+Earshot: MIT, Copyright (c) 2026 Leon Lin. DSP source used for generated procedural effects; no recordings or reference samples are reused.
+Lemo-Opuscar core code: MIT, Copyright (c) 2026 SecondFirst Pty Ltd, trading as LemoLab. The runtime uses core code only; docs/style prompts are not redistributed as product features. License scope in lemo-opuscar/LICENSE; MIT terms in lemo-opuscar/LICENSES/MIT.txt.
+WhisperX: reviewed, not installed or enabled. Source license retained for review copies.
+All selected revisions and file SHA256 hashes are in INTEGRATIONS.json.
+The complete upstream repositories are not installed. Selected files are pinned review/build sources.

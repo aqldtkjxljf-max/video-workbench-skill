@@ -1,0 +1,10 @@
+export const ART_DIRECTIONS:Record<string,string>;
+export type ProductionSettings={artDirection:'follow'|'geometry'|'ink'|'editorial';soundEffects:'off'|'subtle'|'cinematic';duckMusic:boolean};
+export function productionSettings(value?:unknown):ProductionSettings;
+export function semanticRole(text:string,index:number,count:number):string;
+export function semanticStages(scene:{text:string}):string[];
+export function stageStartSeconds(scene:any,stage:string,index?:number):number;
+export function semanticCaptionWarnings(scenes:any[]):string[];
+export function buildSoundEvents(content:any,fps?:number):{frame:number;kind:string;gain:number}[];
+export function narrationWindows(content:any,fps?:number):{start:number;end:number}[];
+export function musicGainAtFrame(frame:number,windows:{start:number;end:number}[],base?:number):number;

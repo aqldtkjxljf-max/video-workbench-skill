@@ -1,0 +1,18 @@
+{
+  "name": "video-workbench",
+  "version": "1.0.0",
+  "platform": "windows",
+  "mainTemplates": 7,
+  "minimumMotionCount": 30,
+  "previewSeconds": 10,
+  "excluded": [
+    "account configuration",
+    "API keys",
+    "private reference media",
+    "uploads",
+    "project history",
+    "render history",
+    "node_modules",
+    "voice model weights"
+  ]
+}

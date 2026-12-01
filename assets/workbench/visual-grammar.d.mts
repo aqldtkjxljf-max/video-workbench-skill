@@ -1,0 +1,10 @@
+export const LAYOUTS:Record<string,string[]>;
+export const ALL_LAYOUTS:string[];
+export const MOTIFS:string[];
+export function inferMotif(text:string):string;
+export type VisualObject={text:string;start:number;end:number;at:number;role?:string;motif?:string};
+export function groundedWords(text:string):string[];
+export function generalCandidates(text:string,index:number,count:number):string[];
+export function chooseLayout(kind:string,style:string,objects:unknown[],history:any[]):string;
+export function makeVisualObjects(scene:any,visual:any):VisualObject[];
+export function auditVisuals(input:any):{autoShots:number;uniqueStructures:number;uniqueCompositions:number;compositionCounts:Record<string,number>;warnings:string[]};

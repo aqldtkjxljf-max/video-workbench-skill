@@ -1,0 +1,363 @@
+{
+  "id": "fbc58d04-99a5-4e8e-ba30-dc779bb118b7",
+  "versions": [
+    {
+      "name": "鎏光生长",
+      "createdAt": "2026-11-30T13:00:45.650Z",
+      "content": {
+        "title": "鎏光生长 · 动效示例",
+        "ratio": "9:16",
+        "fps": 30,
+        "background": "#0d0a06",
+        "textColor": "#eee9db",
+        "accent": "#e8c57e",
+        "visualMode": "auto",
+        "production": {
+          "artDirection": "follow",
+          "soundEffects": "off",
+          "duckMusic": false
+        },
+        "motionPack": {
+          "group": "鎏光生长",
+          "autoSelect": true,
+          "kinds": [
+            "info_title",
+            "info_reveal",
+            "info_compare",
+            "info_network"
+          ],
+          "version": 1,
+          "recipes": [
+            "gilded_curtain",
+            "gilded_iris",
+            "gilded_letters",
+            "gilded_halo",
+            "gilded_spotlight",
+            "gilded_underline",
+            "gilded_relay",
+            "gilded_bracket",
+            "gilded_quote",
+            "gilded_steps",
+            "gilded_timeline",
+            "gilded_conveyor",
+            "gilded_stack",
+            "gilded_fan",
+            "gilded_peel",
+            "gilded_split",
+            "gilded_growth",
+            "gilded_threshold",
+            "gilded_radial",
+            "gilded_network",
+            "gilded_orbit",
+            "gilded_sieve",
+            "gilded_funnel",
+            "gilded_scanner",
+            "gilded_lens",
+            "gilded_gather",
+            "gilded_drawer",
+            "gilded_nested",
+            "gilded_gate",
+            "gilded_return"
+          ],
+          "recipeVersion": 1
+        },
+        "referenceDesign": {
+          "description": "暖黑与古金、宋体、纵向留白、粒子光晕与轨道；用积累、对照、临界变化和回收主题组织叙事。",
+          "source": {
+            "fps": 60,
+            "duration": 144.16666666666666,
+            "frames": 8650,
+            "size": [
+              2160,
+              3840
+            ]
+          },
+          "notes": "观察窗口来自整片代表帧，不宣称原工程逐层还原。保留风格，不复制音轨、原字幕、署名和固定数值。",
+          "effects": [
+            {
+              "name": "光晕主题",
+              "window": "0–14秒",
+              "sequence": "粒子渐亮、同心轨道扩展、主词聚焦",
+              "variation": "主词与辅助词随话题更换"
+            },
+            {
+              "name": "积累光轨",
+              "window": "19–32秒",
+              "sequence": "坐标基准出现、曲线描绘、光点沿线运动",
+              "variation": "文稿涉及减少时反向；无数值时只做关系示意"
+            },
+            {
+              "name": "临界转折",
+              "window": "32–40秒",
+              "sequence": "参考线先出、曲线越过转折区、强调交给结论",
+              "variation": "触发词随阈值、突破、临界等机制变化"
+            },
+            {
+              "name": "双侧对照",
+              "window": "50–76秒",
+              "sequence": "两组当前论点分开建立、局部依次强调",
+              "variation": "不继承原片实验数字或模型结论"
+            },
+            {
+              "name": "粒子关系",
+              "window": "82–100秒",
+              "sequence": "当前概念聚散、连线分批建立",
+              "variation": "节点与布局由文稿关系和数量决定"
+            },
+            {
+              "name": "主题回响",
+              "window": "118–144秒",
+              "sequence": "轨道缓慢收拢、主词回收、装饰淡出",
+              "variation": "用当前结论收束，不复制原片励志台词"
+            }
+          ]
+        },
+        "scenes": [
+          {
+            "text": "一个问题，怎样带出新的理解？",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "gilded_curtain",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "从一个细节，观察整个过程。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "gilded_iris",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "复杂知识，也能讲得清楚。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "gilded_letters",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "回到问题，重新理解整体。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "gilded_halo",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "理解结构，需要抓住关键联系。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "gilded_spotlight",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "重要的变化，往往藏在细节中。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "gilded_underline",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "先观察细节，再理解整体。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "gilded_relay",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "边界决定了讨论的范围。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "gilded_bracket",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "理解的起点，是提出清楚的问题。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "gilded_quote",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "先收集资料，再核对来源，最后整理结果。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "gilded_steps",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "首先记录问题，随后尝试，最后回顾。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "gilded_timeline",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "材料进入流程，经过检查，形成结果。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "gilded_conveyor",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "整体包含材料、结构和联系。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "gilded_stack",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "资料分别来自书籍、文章和记录。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "gilded_fan",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "拆开外层，才能观察内部的联系。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "gilded_peel",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "相比堆放，分类更方便查找。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "gilded_split",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "练习带来逐渐积累，变化也会慢慢显现。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "gilded_growth",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "积累达到临界点，变化才开始显现。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "gilded_threshold",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "中心概念连接材料、方法与目标。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "gilded_radial",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "材料之间相互连接，形成结构。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "gilded_network",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "观察、尝试与反馈，组成循环。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "gilded_orbit",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "剔除重复资料，保留可查证的内容。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "gilded_sieve",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "筛选相关材料，保留需要的部分。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "gilded_funnel",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "先查找目录，再核对资料来源。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "gilded_scanner",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "放大一个细节，检查其中的联系。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "gilded_lens",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "把零散记录收集起来，再统一整理。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "gilded_gather",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "将查证过的资料归档，方便下次查找。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "gilded_drawer",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "整体包含部分，部分仍有自己的边界。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "gilded_nested",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "如果标签准确，就保留，否则重新检查。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "gilded_gate",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "回到起点，让下一次行动更清楚。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "gilded_return",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          }
+        ],
+        "audioVolume": 1
+      }
+    }
+  ],
+  "name": "鎏光生长",
+  "updatedAt": "2026-11-30T13:00:45.650Z"
+}

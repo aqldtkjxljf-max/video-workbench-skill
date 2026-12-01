@@ -1,0 +1,9 @@
+.layer-editor{margin-top:12px;border-top:1px solid var(--line);padding-top:8px;font-size:12px;line-height:1.7}
+.layer-editor summary{cursor:pointer;color:var(--accent)}
+.layer-editor label{display:inline-flex;align-items:center;gap:4px;flex-wrap:wrap}
+.layer-editor input[type=number]{width:64px;color:var(--text);background:#151a16;border:1px solid var(--line);border-radius:5px;padding:3px}
+.layer-editor input[type=color]{width:28px;height:25px}
+.layer-editor select{color:var(--text);background:#151a16;border:1px solid var(--line);padding:4px;border-radius:5px}
+.layer-item{border:1px solid var(--line);border-radius:8px;padding:10px;margin-top:8px;display:flex;flex-wrap:wrap;gap:8px}
+.layer-item>.scene-row{width:100%;flex-wrap:wrap}.layer-editor>.scene-row{margin-top:9px;flex-wrap:wrap}
+.layer-upload-label{position:relative;overflow:hidden}.layer-upload{position:absolute;inset:0;opacity:0;width:100%;cursor:pointer}.layer-file{color:var(--muted);font-size:11px;overflow-wrap:anywhere}

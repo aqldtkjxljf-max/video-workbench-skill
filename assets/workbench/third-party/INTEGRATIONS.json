@@ -1,0 +1,303 @@
+{
+  "integrations": [
+    {
+      "repo": "alchaincyf/huashu-art-motion",
+      "commit": "9febcecee7e146cc2785beead188a5ae0e21eb65",
+      "license": {
+        "key": "mit",
+        "name": "MIT License",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit",
+        "node_id": "MDc6TGljZW5zZTEz"
+      },
+      "status": "adapted",
+      "usage": "理性几何、水墨留白的色彩、留白、线条与层次，重写为本机Remotion组件。",
+      "implementation": [
+        "video-template/src/ArtDirection.tsx"
+      ],
+      "downloadedFiles": [
+        {
+          "path": "LICENSE",
+          "sha256": "6d6a2a9caf2e6d2b76974050427053b2892d8aa4c33fd168ce63a537fcee9d96"
+        },
+        {
+          "path": "README.md",
+          "sha256": "f2a312799625016016ae3916992a0cd336cec0eb9d5c5d37e2372ea4516bbd1b"
+        },
+        {
+          "path": "references/动画语法/t1_3b1b.md",
+          "sha256": "23fc11ea77a5f14b34768398f61240787e459debeac8f3fd5109f6ea5e43d827"
+        },
+        {
+          "path": "references/动画语法/y2_vox.md",
+          "sha256": "adb0491d000cd2205b37c4739b7885c817737ff11dd73331f8c99d5c5a8871d3"
+        },
+        {
+          "path": "references/动画语法/y5_kinetic_type.md",
+          "sha256": "97b200e68231d71cd10cf3f1027b4db36e99ce9a06004891d644994883bb15e2"
+        },
+        {
+          "path": "references/风格配方/12_bauhaus.md",
+          "sha256": "729623cbc414f11d1c1629dcae0d1e64452acd7fdfc5c07bd41f44149f13c59d"
+        },
+        {
+          "path": "references/风格配方/17_ink.md",
+          "sha256": "67f396530a9032b523151f649d0d8398562ff9f6acede3ef4aab85c831d2c032"
+        }
+      ]
+    },
+    {
+      "repo": "lemomo-ai/lemo-opuscar",
+      "commit": "439b98af08b04400f8fd8a8dd19cd773c0c96532",
+      "license": {
+        "key": "other",
+        "name": "Other",
+        "spdx_id": "NOASSERTION",
+        "url": null,
+        "node_id": "MDc6TGljZW5zZTA="
+      },
+      "status": "code-adapted",
+      "usage": "仅使用MIT代码：公共缓动函数与程序化click/whoosh；未将风格文档或样片素材嵌入工作台。",
+      "implementation": [
+        "production-math.mjs",
+        ".workbuddy/analysis/build-production-sounds.py"
+      ],
+      "downloadedFiles": [
+        {
+          "path": "LICENSE",
+          "sha256": "07768caf240de25886f48e8053e384f2a7db40f331138671883d7b65f6758da7"
+        },
+        {
+          "path": "README.zh-CN.md",
+          "sha256": "e31239d74d081c3ff630dcab32fca84853f0d0d775580b0930e876f01abf2a67"
+        },
+        {
+          "path": "TECHNIQUE.md",
+          "sha256": "fb9904545be887d1ada6e618528b05e52d1d5cef7e684a21042a3b5c5877fe11"
+        },
+        {
+          "path": "core/lib.js",
+          "sha256": "f6aafa10a156d52b066a39b9445b4d23f3261b326042a92b95bdea4ba71bac24"
+        },
+        {
+          "path": "LICENSES/MIT.txt",
+          "sha256": "b05785f9f18e6716bab63424b11454513b9943a222595b70411009202fc592b5"
+        },
+        {
+          "path": "styles/README.md",
+          "sha256": "8cafc2a27291d4094275d569928c684f4f52e6b3a366a782bf31228fc9ee2f7c"
+        },
+        {
+          "path": "core/audio/sfx.py",
+          "sha256": "d43584b58527a40bd720889bb2fb5c9d62b9868a43fbb73c68e06b1161a75689"
+        },
+        {
+          "path": "core/audio/__pycache__/sfx.cpython-314.pyc",
+          "sha256": "546151b7543153fa1820bfc6b3594075541056079dc107b0e9d1291e96d2adfe"
+        }
+      ]
+    },
+    {
+      "repo": "JeasonKim/knowledge-explainer",
+      "commit": "c45cf38f4c2d470f97f951120545acea0c673147",
+      "license": {
+        "key": "mit",
+        "name": "MIT License",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit",
+        "node_id": "MDc6TGljZW5zZTEz"
+      },
+      "status": "adapted",
+      "usage": "旁白实测时间、字幕与画面分离、机械断句检查与输出质量门。",
+      "implementation": [
+        "production-design.mjs",
+        "export-quality.mjs"
+      ],
+      "downloadedFiles": [
+        {
+          "path": "LICENSE",
+          "sha256": "fd2a3f3ab3971cf335f453d6cfb61c5b0de1ec8cea031d228992ad94c0361ae7"
+        },
+        {
+          "path": "README.md",
+          "sha256": "335627260db3f2130bdf781c4676220a42dd132faf0dd8b15c574560260171af"
+        },
+        {
+          "path": "THIRD_PARTY_NOTICES.md",
+          "sha256": "d7ddf9d7169c31fbd854e0c752adc18e3071710f85cdfd4159d947b75f09f66c"
+        },
+        {
+          "path": "skill/engine/packages/narration/src/allocate-narration-timeline.ts",
+          "sha256": "efede7e0ecceeb863ccb69edd28afc24c4750304a101f379fce2ba85f74a0c45"
+        },
+        {
+          "path": "skill/engine/packages/narration/src/create-local-forced-alignment-timing-map.ts",
+          "sha256": "f9a283ad336e5717107126b59d65b451988c3f2911297a6334daf4f169598027"
+        },
+        {
+          "path": "skill/engine/packages/narration/src/resolve-measured-narration-timeline.ts",
+          "sha256": "f377ef56633b0f3399b815f9625adaca5e13b9bfb2d831aa531da23606226439"
+        },
+        {
+          "path": "skill/engine/packages/knowledge-explainer/src/knowledge-explainer/caption-segmentation.ts",
+          "sha256": "6556919e1eaa6f992d5d137599d316600d15377fecfb0b13e916e4290ed16711"
+        },
+        {
+          "path": "skill/engine/apps/cli/src/resolve-project-quality-gate.ts",
+          "sha256": "2ac71ac5b5c1a6a4cc5f5b30b603a7cdead42c41855375f6474b8a8bd9b981f7"
+        }
+      ]
+    },
+    {
+      "repo": "Leonxlnx/earshot",
+      "commit": "7a7f7c5c70d4a763a1eca4b3666af7c77e313f97",
+      "license": {
+        "key": "mit",
+        "name": "MIT License",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit",
+        "node_id": "MDc6TGljZW5zZTEz"
+      },
+      "status": "runtime-build",
+      "usage": "直接调用MIT DSP的bell、fade、normalize生成本地音效，应用稀疏动作音效调度。",
+      "implementation": [
+        ".workbuddy/analysis/build-production-sounds.py",
+        "production-design.mjs"
+      ],
+      "downloadedFiles": [
+        {
+          "path": "LICENSE",
+          "sha256": "d9177365c7471d18ecd623ce7b8849e26ab8d7e7fea13e1fcbda62397ecb9db8"
+        },
+        {
+          "path": "README.md",
+          "sha256": "ccea9fa0a0efc3b91655026a57593b5219a5e09a8c286b48d2545784fa9631a8"
+        },
+        {
+          "path": "docs/motion-sfx-techniques.md",
+          "sha256": "b365712f3959e734a9eabc398cf8816c7d709c8c9bbd08cc5f2e333cfae2ba18"
+        },
+        {
+          "path": "docs/SFX.md",
+          "sha256": "4457ec8ba979aae86ae5ad8c4af8d7dab86840cc3d60e12d7b77ba47e4d535ef"
+        },
+        {
+          "path": "earshot/api.py",
+          "sha256": "38783fc29bd1d98a4efbb74915ad7923ee5ac9df582568dd43f3da175918b504"
+        },
+        {
+          "path": "earshot/audio.py",
+          "sha256": "add15ed1489d333c45266e45c1461ca34312b80f32eee7fd483ed4338c31b3da"
+        },
+        {
+          "path": "earshot/forge/dsp.py",
+          "sha256": "3c8f60be1d5096b591af3154803bb9eea57be07279aa267801d2e8abcc3aeda7"
+        },
+        {
+          "path": "earshot/sounds/synth.py",
+          "sha256": "7cbc8208e9d166b89c1d3d800d59af6119077444c176eeb92ba054d8425ed8fc"
+        },
+        {
+          "path": "earshot/synth/chip.py",
+          "sha256": "2b0aea9c2a42a6baa986ce2f051e4b394e152c551ec4d98a7f485f1aa1940c9b"
+        },
+        {
+          "path": "earshot/synth/design.py",
+          "sha256": "4dcfbe2697e60109c56cc28d63621a85c03f620bd1af7847a94f4562d197ccf0"
+        },
+        {
+          "path": "earshot/synth/drums.py",
+          "sha256": "f7ddd5c6dee734f5a3cc4be3ab605dad2c8d575e3476e1d3adb3fca5ad324061"
+        },
+        {
+          "path": "earshot/synth/patches.py",
+          "sha256": "e1428565326907a8c78cd6e82547b02ac23737afd9ac3e063591c59193d637a6"
+        },
+        {
+          "path": "earshot/synth/perform.py",
+          "sha256": "8d6f66c737fb5e2842f3eea6487af0d2d3d859e90965ce78dc6a660884718c4a"
+        },
+        {
+          "path": "earshot/synth/phrase.py",
+          "sha256": "a185ac48b9e9d02a2cb930804b42500835f5d85096e74a7a8ff71bea85b1bb6a"
+        },
+        {
+          "path": "earshot/synth/played.py",
+          "sha256": "b26f0c8bad37fe99161679bb9b66c9649cf66816987ab0c6e28f8327e1170d29"
+        },
+        {
+          "path": "earshot/synth/quilt.py",
+          "sha256": "fcc7f79e9d77e20e19910c42b8a08848ba5ea45ddb93647132108c02cd1b4d56"
+        },
+        {
+          "path": "earshot/synth/resyn.py",
+          "sha256": "9baa192acf82fbcfe000e75a9502cda3b92ed7f9e67152abc092b9166101fb67"
+        },
+        {
+          "path": "earshot/synth/space.py",
+          "sha256": "906d0b4adcca004fea386f86e707a0d45752605806bbe6655532bfbaac3ce4a2"
+        },
+        {
+          "path": "earshot/synth/strings.py",
+          "sha256": "12b4530f25ccad80c1b3d3091957a847cb14d3d484e8be314d416bbd01af4ae6"
+        },
+        {
+          "path": "earshot/synth/struck.py",
+          "sha256": "b612927cc7e1b7d18a0cac80126a5fa7befb18b907a77ac280742fd8c63f9026"
+        },
+        {
+          "path": "earshot/synth/texture.py",
+          "sha256": "83de93ccc7228efd63d4186a8c7b79f38fbf31ef18a7e1ea18b9205471386b63"
+        },
+        {
+          "path": "earshot/synth/voice.py",
+          "sha256": "673bb1b971740cc94ddabb191a074ee6fe1395c073d14ae6cf67bfb4804c9d9f"
+        },
+        {
+          "path": "earshot/synth/voices.py",
+          "sha256": "305e4a5e651aa94a74a403617d54aa3e23676862fc190dfb36d9f3c2f80cd4ea"
+        },
+        {
+          "path": "earshot/synth/__init__.py",
+          "sha256": "22ff21e17d458133203d6044fc977213a0e25d928e5c9820e27139c25ac32cdd"
+        },
+        {
+          "path": "earshot/forge/recipes/brightswish.py",
+          "sha256": "ee39aeaa6c73bc3ec6349afd2734a5ad1e3d92c8fa327cd68581124f20095a8b"
+        },
+        {
+          "path": "earshot/forge/recipes/click.py",
+          "sha256": "efa9b18ce7cb3a217ea462da0cab8450bca723c29b21b2a9dbdd3f3cb8733520"
+        },
+        {
+          "path": "earshot/forge/__pycache__/dsp.cpython-314.pyc",
+          "sha256": "fa71a3f56f060ad40695015595620b8dbed861e1fcdc61f0bcf8a5015be6b1d2"
+        }
+      ]
+    },
+    {
+      "repo": "m-bain/whisperX",
+      "commit": "8d8e43bf3698dd1df4b011c0f1a8dd1d468ae365",
+      "license": {
+        "key": "bsd-2-clause",
+        "name": "BSD 2-Clause \"Simplified\" License",
+        "spdx_id": "BSD-2-Clause",
+        "url": "https://api.github.com/licenses/bsd-2-clause",
+        "node_id": "MDc6TGljZW5zZTQ="
+      },
+      "status": "review-only",
+      "usage": "仅评估，未安装ASR/对齐模型，当前字幕沿用实际合成短句时间；不冒充字级强制对齐。",
+      "implementation": [],
+      "downloadedFiles": [
+        {
+          "path": "LICENSE",
+          "sha256": "cddc25bce26226b4a04ed12839d9006b7a4403da9020ef6428ef7282a6567441"
+        },
+        {
+          "path": "README.md",
+          "sha256": "cd84507e53e25c5acedd228c8c32856897f22d6fe3499aec33c200ba79a456f5"
+        }
+      ]
+    }
+  ]
+}

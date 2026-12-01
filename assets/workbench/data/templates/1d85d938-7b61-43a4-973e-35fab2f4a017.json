@@ -1,0 +1,310 @@
+{
+  "id": "1d85d938-7b61-43a4-973e-35fab2f4a017",
+  "versions": [
+    {
+      "name": "字有锋芒",
+      "createdAt": "2026-11-30T13:00:45.705Z",
+      "content": {
+        "title": "字有锋芒 · 动效示例",
+        "ratio": "16:9",
+        "accent": "#d8ff3e",
+        "background": "#080a09",
+        "textColor": "#f5f3ed",
+        "audioVolume": 1,
+        "review": null,
+        "scenes": [
+          {
+            "text": "一个问题，怎样带出新的理解？",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "keyword_curtain",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "从一个细节，观察整个过程。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "keyword_iris",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "复杂知识，也能讲得清楚。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "keyword_letters",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "回到问题，重新理解整体。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "keyword_halo",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "理解结构，需要抓住关键联系。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "keyword_spotlight",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "重要的变化，往往藏在细节中。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "keyword_underline",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "先观察细节，再理解整体。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "keyword_relay",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "边界决定了讨论的范围。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "keyword_bracket",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "理解的起点，是提出清楚的问题。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "keyword_quote",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "先收集资料，再核对来源，最后整理结果。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "keyword_steps",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "首先记录问题，随后尝试，最后回顾。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "keyword_timeline",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "材料进入流程，经过检查，形成结果。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "keyword_conveyor",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "整体包含材料、结构和联系。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "keyword_stack",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "资料分别来自书籍、文章和记录。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "keyword_fan",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "拆开外层，才能观察内部的联系。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "keyword_peel",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "相比堆放，分类更方便查找。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "keyword_split",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "效率与准确，都需要认真考虑。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "keyword_balance",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "从零散记录，转为清楚的分类。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "keyword_flip",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "中心概念连接材料、方法与目标。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "keyword_radial",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "材料之间相互连接，形成结构。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "keyword_network",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "观察、尝试与反馈，组成循环。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "keyword_orbit",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "剔除重复资料，保留可查证的内容。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "keyword_sieve",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "筛选相关材料，保留需要的部分。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "keyword_funnel",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "先查找目录，再核对资料来源。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "keyword_scanner",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "放大一个细节，检查其中的联系。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "keyword_lens",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "把零散记录收集起来，再统一整理。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "keyword_gather",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "将查证过的资料归档，方便下次查找。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "keyword_drawer",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "整体包含部分，部分仍有自己的边界。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "keyword_nested",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "如果标签准确，就保留，否则重新检查。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "keyword_gate",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "回到起点，让下一次行动更清楚。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "keyword_return",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          }
+        ],
+        "fps": 30,
+        "visualMode": "auto",
+        "motionPack": {
+          "group": "原片·黑底关键词",
+          "kinds": [
+            "headline",
+            "focus"
+          ],
+          "autoSelect": true,
+          "recipes": [
+            "keyword_curtain",
+            "keyword_iris",
+            "keyword_letters",
+            "keyword_halo",
+            "keyword_spotlight",
+            "keyword_underline",
+            "keyword_relay",
+            "keyword_bracket",
+            "keyword_quote",
+            "keyword_steps",
+            "keyword_timeline",
+            "keyword_conveyor",
+            "keyword_stack",
+            "keyword_fan",
+            "keyword_peel",
+            "keyword_split",
+            "keyword_balance",
+            "keyword_flip",
+            "keyword_radial",
+            "keyword_network",
+            "keyword_orbit",
+            "keyword_sieve",
+            "keyword_funnel",
+            "keyword_scanner",
+            "keyword_lens",
+            "keyword_gather",
+            "keyword_drawer",
+            "keyword_nested",
+            "keyword_gate",
+            "keyword_return"
+          ],
+          "recipeVersion": 1
+        },
+        "production": {
+          "artDirection": "follow",
+          "soundEffects": "off",
+          "duckMusic": false
+        }
+      }
+    }
+  ],
+  "name": "字有锋芒",
+  "updatedAt": "2026-11-30T13:00:45.705Z"
+}

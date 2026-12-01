@@ -1,0 +1,99 @@
+{
+  "title": "纸上知行 · 风格预览",
+  "ratio": "16:9",
+  "background": "#f3ede4",
+  "textColor": "#1d1915",
+  "accent": "#b85134",
+  "audioVolume": 1,
+  "motionPack": {
+    "group": "人生教程·纸感",
+    "autoSelect": true,
+    "kinds": [
+      "paper_hook",
+      "paper_lines",
+      "eye_close",
+      "pose_shift",
+      "paper_note",
+      "paper_stamp",
+      "paper_end",
+      "paper_wipe"
+    ],
+    "version": 1,
+    "sourceStudy": "reference-expansion",
+    "notes": "生成新话题时重提取内容，旧截图不自动沿用。",
+    "recipes": [
+      "paper_page",
+      "paper_fold",
+      "paper_letters",
+      "paper_stamp",
+      "paper_spotlight",
+      "paper_underline",
+      "paper_relay",
+      "paper_bracket",
+      "paper_quote",
+      "paper_steps",
+      "paper_timeline",
+      "paper_conveyor",
+      "paper_stack",
+      "paper_fan",
+      "paper_peel",
+      "paper_split",
+      "paper_balance",
+      "paper_flip",
+      "paper_radial",
+      "paper_network",
+      "paper_orbit",
+      "paper_sieve",
+      "paper_funnel",
+      "paper_scanner",
+      "paper_lens",
+      "paper_gather",
+      "paper_drawer",
+      "paper_nested",
+      "paper_gate",
+      "paper_return"
+    ],
+    "recipeVersion": 1
+  },
+  "scenes": [
+    {
+      "text": "一个问题，怎样带出新的理解？",
+      "duration": 2.5,
+      "layers": [],
+      "motionRecipe": "paper_page",
+      "transition": "fade",
+      "transitionDuration": 0.15
+    },
+    {
+      "text": "从一个细节，观察整个过程。",
+      "duration": 2.5,
+      "layers": [],
+      "motionRecipe": "paper_fold",
+      "transition": "fade",
+      "transitionDuration": 0.15
+    },
+    {
+      "text": "资料分别来自书籍、文章和记录。",
+      "duration": 2.5,
+      "layers": [],
+      "motionRecipe": "paper_fan",
+      "transition": "fade",
+      "transitionDuration": 0.15
+    },
+    {
+      "text": "把零散记录收集起来，再统一整理。",
+      "duration": 2.5,
+      "layers": [],
+      "motionRecipe": "paper_gather",
+      "transition": "fade",
+      "transitionDuration": 0.15
+    }
+  ],
+  "fps": 30,
+  "visualMode": "auto",
+  "production": {
+    "artDirection": "follow",
+    "soundEffects": "off",
+    "duckMusic": false
+  }
+}

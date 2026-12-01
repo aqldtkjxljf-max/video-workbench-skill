@@ -1,0 +1,525 @@
+{
+  "id": "5fb81136-6906-4fc1-bf59-0a1ec5302fbf",
+  "versions": [
+    {
+      "name": "星河纪事",
+      "createdAt": "2026-11-30T13:51:44.967Z",
+      "content": {
+        "title": "星河纪事 · 可换题动效",
+        "ratio": "16:9",
+        "fps": 30,
+        "visualMode": "auto",
+        "background": "#050817",
+        "textColor": "#eeeef4",
+        "accent": "#e9cc86",
+        "audioVolume": 1,
+        "motionPack": {
+          "group": "星河纪事",
+          "autoSelect": true,
+          "kinds": [
+            "info_title",
+            "info_network",
+            "info_axis"
+          ],
+          "recipes": [
+            "chronicle_epoch",
+            "chronicle_dot_title",
+            "chronicle_assembly",
+            "chronicle_input_core",
+            "chronicle_layer_flow",
+            "chronicle_mesh",
+            "chronicle_truth_grid",
+            "chronicle_split_plane",
+            "chronicle_perspective",
+            "chronicle_tree",
+            "chronicle_data_tower",
+            "chronicle_twin_bars",
+            "chronicle_attention",
+            "chronicle_relay",
+            "chronicle_board",
+            "chronicle_ribbon",
+            "chronicle_pixels",
+            "chronicle_screens",
+            "chronicle_orbit_lights",
+            "chronicle_award",
+            "chronicle_periods",
+            "chronicle_acceleration",
+            "chronicle_time_zoom",
+            "chronicle_glass",
+            "chronicle_scan",
+            "chronicle_depth_layers",
+            "chronicle_globe",
+            "chronicle_cloud_focus",
+            "chronicle_equation",
+            "chronicle_coda"
+          ],
+          "recipeVersion": 1
+        },
+        "referenceDesign": {
+          "name": "星河纪事",
+          "description": "深蓝星空、宋体年代角标、巨大半透明年份、金白点阵、蓝色神经光流、透视网格和弧桥。无年代的题材使用主题标记；按文稿灵活选择机制，不复用原片历史数据。",
+          "source": {
+            "fps": 30,
+            "frames": 3600,
+            "width": 1024,
+            "height": 576,
+            "duration": 120
+          },
+          "observed": [
+            {
+              "window": "0–12秒",
+              "sequence": "散点聚成点阵文字，年份与题记进入。"
+            },
+            {
+              "window": "12–30秒",
+              "sequence": "点阵输入汇入光核，方阵与分界关系展开。"
+            },
+            {
+              "window": "30–60秒",
+              "sequence": "透视棋盘、多层节点、侧边数据卡与落点。"
+            },
+            {
+              "window": "60–90秒",
+              "sequence": "词间弧线、蓝金曲线、像素纹理与屏幕阵列。"
+            },
+            {
+              "window": "90–120秒",
+              "sequence": "跨年弧桥、加速曲线、旋转球面网络与收束题记。"
+            }
+          ],
+          "effects": [
+            {
+              "name": "年代浮现",
+              "window": "参考风格延展 · 非逐帧复刻",
+              "sequence": "巨大年份在背景浮现，角标与当前事件进入。",
+              "variation": "按话题替换字形、节点、年份和已有数值；无年份时使用主题标记，不凭空编造年代或统计数据。"
+            },
+            {
+              "name": "点阵题记",
+              "window": "参考风格延展 · 非逐帧复刻",
+              "sequence": "文字点阵逐行点亮，白金亮核沿字形流动。",
+              "variation": "按话题替换字形、节点、年份和已有数值；无年份时使用主题标记，不凭空编造年代或统计数据。"
+            },
+            {
+              "name": "星尘成字",
+              "window": "参考风格延展 · 非逐帧复刻",
+              "sequence": "散点从四周收拢，组成新主题的字形。",
+              "variation": "按话题替换字形、节点、年份和已有数值；无年份时使用主题标记，不凭空编造年代或统计数据。"
+            },
+            {
+              "name": "输入汇光",
+              "window": "参考风格延展 · 非逐帧复刻",
+              "sequence": "多路信息沿弧线汇入光核，再流向输出。",
+              "variation": "按话题替换字形、节点、年份和已有数值；无年份时使用主题标记，不凭空编造年代或统计数据。"
+            },
+            {
+              "name": "神经光流",
+              "window": "参考风格延展 · 非逐帧复刻",
+              "sequence": "多层节点逐批亮起，信号沿层间路径传递。",
+              "variation": "按话题替换字形、节点、年份和已有数值；无年份时使用主题标记，不凭空编造年代或统计数据。"
+            },
+            {
+              "name": "星网联结",
+              "window": "参考风格延展 · 非逐帧复刻",
+              "sequence": "节点进入后织出关系网，焦点沿边移动。",
+              "variation": "按话题替换字形、节点、年份和已有数值；无年份时使用主题标记，不凭空编造年代或统计数据。"
+            },
+            {
+              "name": "逻辑方阵",
+              "window": "参考风格延展 · 非逐帧复刻",
+              "sequence": "条目排成方阵，选中行列依次显现。",
+              "variation": "按话题替换字形、节点、年份和已有数值；无年份时使用主题标记，不凭空编造年代或统计数据。"
+            },
+            {
+              "name": "分界推演",
+              "window": "参考风格延展 · 非逐帧复刻",
+              "sequence": "两类对象分居两侧，分界线旋转并定格。",
+              "variation": "按话题替换字形、节点、年份和已有数值；无年份时使用主题标记，不凭空编造年代或统计数据。"
+            },
+            {
+              "name": "纵深网格",
+              "window": "参考风格延展 · 非逐帧复刻",
+              "sequence": "网格从远处展开，焦点沿纵深线向前移动。",
+              "variation": "按话题替换字形、节点、年份和已有数值；无年份时使用主题标记，不凭空编造年代或统计数据。"
+            },
+            {
+              "name": "推演分枝",
+              "window": "参考风格延展 · 非逐帧复刻",
+              "sequence": "根节点分出路径，按文稿时点展开下一层。",
+              "variation": "按话题替换字形、节点、年份和已有数值；无年份时使用主题标记，不凭空编造年代或统计数据。"
+            },
+            {
+              "name": "数据阶塔",
+              "window": "参考风格延展 · 非逐帧复刻",
+              "sequence": "原文数值对应柱高，数值标签逐项显现。",
+              "variation": "按话题替换字形、节点、年份和已有数值；无年份时使用主题标记，不凭空编造年代或统计数据。"
+            },
+            {
+              "name": "双柱对读",
+              "window": "参考风格延展 · 非逐帧复刻",
+              "sequence": "两个已有数值进入同一比例尺，连接点随柱体上升。",
+              "variation": "按话题替换字形、节点、年份和已有数值；无年份时使用主题标记，不凭空编造年代或统计数据。"
+            },
+            {
+              "name": "词间弧线",
+              "window": "参考风格延展 · 非逐帧复刻",
+              "sequence": "词语节点依次显现，弧线连接彼此相关的部分。",
+              "variation": "按话题替换字形、节点、年份和已有数值；无年份时使用主题标记，不凭空编造年代或统计数据。"
+            },
+            {
+              "name": "路径接力",
+              "window": "参考风格延展 · 非逐帧复刻",
+              "sequence": "光点接力通过若干节点，旧节点保留为过程线索。",
+              "variation": "按话题替换字形、节点、年份和已有数值；无年份时使用主题标记，不凭空编造年代或统计数据。"
+            },
+            {
+              "name": "落点推演",
+              "window": "参考风格延展 · 非逐帧复刻",
+              "sequence": "网格中的落点依次出现，路径回顾先后顺序。",
+              "variation": "按话题替换字形、节点、年份和已有数值；无年份时使用主题标记，不凭空编造年代或统计数据。"
+            },
+            {
+              "name": "曲线掠光",
+              "window": "参考风格延展 · 非逐帧复刻",
+              "sequence": "蓝金曲线连续起伏，亮点沿曲线掠过。",
+              "variation": "按话题替换字形、节点、年份和已有数值；无年份时使用主题标记，不凭空编造年代或统计数据。"
+            },
+            {
+              "name": "像素织景",
+              "window": "参考风格延展 · 非逐帧复刻",
+              "sequence": "像素列由暗到明显现，组成不断变化的色彩结构。",
+              "variation": "按话题替换字形、节点、年份和已有数值；无年份时使用主题标记，不凭空编造年代或统计数据。"
+            },
+            {
+              "name": "光幕阵列",
+              "window": "参考风格延展 · 非逐帧复刻",
+              "sequence": "多个独立画面窗口错峰入场，窗口内光球沿轨迹运动。",
+              "variation": "按话题替换字形、节点、年份和已有数值；无年份时使用主题标记，不凭空编造年代或统计数据。"
+            },
+            {
+              "name": "光群编组",
+              "window": "参考风格延展 · 非逐帧复刻",
+              "sequence": "不同对象沿环形轨道进入各自分组。",
+              "variation": "按话题替换字形、节点、年份和已有数值；无年份时使用主题标记，不凭空编造年代或统计数据。"
+            },
+            {
+              "name": "光环定格",
+              "window": "参考风格延展 · 非逐帧复刻",
+              "sequence": "金色环线与粒子环绕原文重点，最后收束成圆章。",
+              "variation": "按话题替换字形、节点、年份和已有数值；无年份时使用主题标记，不凭空编造年代或统计数据。"
+            },
+            {
+              "name": "跨年弧桥",
+              "window": "参考风格延展 · 非逐帧复刻",
+              "sequence": "原文年份按真实先后排列，弧桥标记两点之间的年差。",
+              "variation": "按话题替换字形、节点、年份和已有数值；无年份时使用主题标记，不凭空编造年代或统计数据。"
+            },
+            {
+              "name": "加速天际",
+              "window": "参考风格延展 · 非逐帧复刻",
+              "sequence": "上扬光轨与压缩的节点间距表现节奏加快，不添加测量值。",
+              "variation": "按话题替换字形、节点、年份和已有数值；无年份时使用主题标记，不凭空编造年代或统计数据。"
+            },
+            {
+              "name": "时标聚焦",
+              "window": "参考风格延展 · 非逐帧复刻",
+              "sequence": "时间标尺平移，当前阶段在中线处放大定格。",
+              "variation": "按话题替换字形、节点、年份和已有数值；无年份时使用主题标记，不凭空编造年代或统计数据。"
+            },
+            {
+              "name": "玻璃证据",
+              "window": "参考风格延展 · 非逐帧复刻",
+              "sequence": "半透明信息卡悬浮进入，原文出处或重点分条显示。",
+              "variation": "按话题替换字形、节点、年份和已有数值；无年份时使用主题标记，不凭空编造年代或统计数据。"
+            },
+            {
+              "name": "循迹检索",
+              "window": "参考风格延展 · 非逐帧复刻",
+              "sequence": "扫描光核沿路径巡行，命中对象依次亮起。",
+              "variation": "按话题替换字形、节点、年份和已有数值；无年份时使用主题标记，不凭空编造年代或统计数据。"
+            },
+            {
+              "name": "空间分层",
+              "window": "参考风格延展 · 非逐帧复刻",
+              "sequence": "不同深度的平面错位展开，标注逐层出现。",
+              "variation": "按话题替换字形、节点、年份和已有数值；无年份时使用主题标记，不凭空编造年代或统计数据。"
+            },
+            {
+              "name": "星球织网",
+              "window": "参考风格延展 · 非逐帧复刻",
+              "sequence": "节点绕球面转动，近远侧以大小和透明度区分。",
+              "variation": "按话题替换字形、节点、年份和已有数值；无年份时使用主题标记，不凭空编造年代或统计数据。"
+            },
+            {
+              "name": "星群聚焦",
+              "window": "参考风格延展 · 非逐帧复刻",
+              "sequence": "散点向焦点收拢，原文关键词在光群中显现。",
+              "variation": "按话题替换字形、节点、年份和已有数值；无年份时使用主题标记，不凭空编造年代或统计数据。"
+            },
+            {
+              "name": "公式显影",
+              "window": "参考风格延展 · 非逐帧复刻",
+              "sequence": "仅将原文提供的公式逐段揭示，扫描线突出当前部分。",
+              "variation": "按话题替换字形、节点、年份和已有数值；无年份时使用主题标记，不凭空编造年代或统计数据。"
+            },
+            {
+              "name": "星河终章",
+              "window": "参考风格延展 · 非逐帧复刻",
+              "sequence": "外围星点渐隐，主题与结语留在深蓝画面中央。",
+              "variation": "按话题替换字形、节点、年份和已有数值；无年份时使用主题标记，不凭空编造年代或统计数据。"
+            }
+          ]
+        },
+        "scenes": [
+          {
+            "text": "2000年，开始记录问题。2010年，重新整理方法。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "chronicle_epoch",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "一个问题，可以怎样展开？",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "chronicle_dot_title",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "让零散的知识，形成清楚的理解。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "chronicle_assembly",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "输入材料，经过整理，输出清楚的结果。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "chronicle_input_core",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "不同层相互连接，逐步传递信息。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "chronicle_layer_flow",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "问题、材料与方法，相互连接。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "chronicle_mesh",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "如果标签准确，就保留；否则重新检查。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "chronicle_truth_grid",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "相比随手堆放，分类更方便查找。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "chronicle_split_plane",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "先提出问题，再寻找路径，最后回顾结果。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "chronicle_perspective",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "如果材料充分，就继续分析；否则补充资料。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "chronicle_tree",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "示例数据：第一组有20个，第二组有40个，第三组有80个。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "chronicle_data_tower",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "示例数据：第一组有30个，对比第二组的60个。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "chronicle_twin_bars",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "上下文中的词语，沿着关系相互连接。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "chronicle_attention",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "先收集资料，再核对来源，最后整理记录。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "chronicle_relay",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "观察棋盘的落点，再比较不同布局。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "chronicle_board",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "连续的变化，可以用流动的曲线示意。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "chronicle_ribbon",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "像素排列在一起，组成图像的结构。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "chronicle_pixels",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "多个视频画面，在不同窗口中展开。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "chronicle_screens",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "材料可以分成问题、方法和证据。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "chronicle_orbit_lights",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "一项成果，成为值得纪念的里程碑。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "chronicle_award",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "示例时间线：2000年记录问题，2010年整理方法，2020年回顾结果。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "chronicle_periods",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "变化逐渐加速，节点之间的间隔缩短。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "chronicle_acceleration",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "回顾不同阶段，再聚焦当前的问题。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "chronicle_time_zoom",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "检查资料来源，再核对原文中的结论。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "chronicle_glass",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "查找目录，定位资料，再核对来源。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "chronicle_scan",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "整体包含材料、结构和联系。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "chronicle_depth_layers",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "让不同观点相互连接，形成新的理解。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "chronicle_globe",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "把零散记录汇集起来，抓住关键问题。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "chronicle_cloud_focus",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "原文公式：y = x + 1。先看输入，再观察输出。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "chronicle_equation",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "从问题出发，让理解继续生长。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "chronicle_coda",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          }
+        ],
+        "production": {
+          "artDirection": "follow",
+          "soundEffects": "off",
+          "duckMusic": false
+        }
+      }
+    }
+  ],
+  "name": "星河纪事",
+  "updatedAt": "2026-11-30T13:51:44.967Z"
+}

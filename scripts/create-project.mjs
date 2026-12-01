@@ -1,0 +1,10 @@
+import fs from 'node:fs';import path from 'node:path';import {pathToFileURL} from 'node:url';
+const args=Object.fromEntries(process.argv.slice(2).reduce((rows,arg,i,all)=>arg.startsWith('--')?[...rows,[arg.slice(2),all[i+1]||'']]:rows,[]));
+if(!args.workspace||!args.input||!args.output||!args.template)throw Error('需要 --workspace --input --output --template');
+const root=path.resolve(args.workspace),load=file=>import(pathToFileURL(path.join(root,file)).href);
+const [{createTemplateStore},{applyProductionTemplate},{validateContent},{renderSource,directVisuals}]=await Promise.all([load('template-store.mjs'),load('production-template.mjs'),load('video-content.mjs'),load('visual-director.mjs')]);
+const store=createTemplateStore(path.join(root,'data/templates')),match=store.list().filter(r=>r.id===args.template||r.name===args.template);if(match.length!==1)throw Error('请使用准确的模板名称或ID');
+const record=store.get(match[0].id),content=JSON.parse(fs.readFileSync(path.resolve(args.input),'utf8').replace(/^\uFEFF/,''));
+content.ratio=args.ratio||content.ratio||record.content.ratio;await applyProductionTemplate(content,record.content,{mode:'sequence'});
+const output=path.resolve(args.output);if(fs.existsSync(output))throw Error('输出已存在，请使用新的文件名，避免覆盖旧稿。');
+fs.writeFileSync(output,JSON.stringify(validateContent(renderSource(directVisuals(content))),null,2));console.log(JSON.stringify({file:output,template:record.name,scenes:content.scenes.length}));

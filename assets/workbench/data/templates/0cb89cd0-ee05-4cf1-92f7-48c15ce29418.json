@@ -1,0 +1,369 @@
+{
+  "id": "0cb89cd0-ee05-4cf1-92f7-48c15ce29418",
+  "versions": [
+    {
+      "name": "弦外之理",
+      "createdAt": "2026-11-30T13:00:45.627Z",
+      "content": {
+        "title": "弦外之理 · 动效示例",
+        "ratio": "16:9",
+        "fps": 30,
+        "background": "#070907",
+        "textColor": "#eee9db",
+        "accent": "#e8c57e",
+        "visualMode": "auto",
+        "production": {
+          "artDirection": "follow",
+          "soundEffects": "off",
+          "duckMusic": false
+        },
+        "motionPack": {
+          "group": "弦外之理",
+          "autoSelect": true,
+          "kinds": [
+            "info_title",
+            "info_reveal",
+            "info_compare",
+            "info_network"
+          ],
+          "version": 1,
+          "recipes": [
+            "harmonic_curtain",
+            "harmonic_epicycle",
+            "harmonic_letters",
+            "harmonic_halo",
+            "harmonic_waves",
+            "harmonic_spectrum",
+            "harmonic_phase",
+            "harmonic_texture",
+            "harmonic_quote",
+            "harmonic_steps",
+            "harmonic_timeline",
+            "harmonic_conveyor",
+            "harmonic_stack",
+            "harmonic_decompose",
+            "harmonic_peel",
+            "harmonic_split",
+            "harmonic_balance",
+            "harmonic_flip",
+            "harmonic_radial",
+            "harmonic_network",
+            "harmonic_orbit",
+            "harmonic_sieve",
+            "harmonic_funnel",
+            "harmonic_scanner",
+            "harmonic_projection",
+            "harmonic_gather",
+            "harmonic_drawer",
+            "harmonic_nested",
+            "harmonic_gate",
+            "harmonic_return"
+          ],
+          "recipeVersion": 1
+        },
+        "referenceDesign": {
+          "description": "黑底、琥珀细线、宋体字幕、章节边角与精密留白；用拆分、投影、轨迹、叠加与对照解释机制。",
+          "source": {
+            "fps": 30,
+            "duration": 293.3,
+            "frames": 8799,
+            "size": [
+              1920,
+              1080
+            ]
+          },
+          "notes": "观察窗口来自整片代表帧，不宣称原工程逐层还原。保留风格，不复制音轨、原字幕、署名和固定数值。",
+          "effects": [
+            {
+              "name": "复合波与分量",
+              "window": "0–24秒",
+              "sequence": "主波绘制、分量建立、波形连续流动",
+              "variation": "分量数随内容结构变化；不标造假的频率"
+            },
+            {
+              "name": "成分拆解",
+              "window": "33–65秒",
+              "sequence": "整体先出现、当前成分分层展开",
+              "variation": "非声音话题改用概念与步骤拆解"
+            },
+            {
+              "name": "旋转与轨迹",
+              "window": "65–80秒、203–216秒",
+              "sequence": "圆周运动、端点追踪、轨迹留下尾线",
+              "variation": "只在周期或旋转相关内容中出现"
+            },
+            {
+              "name": "频谱关系",
+              "window": "102–140秒",
+              "sequence": "波形与谱线分区、扫描光点移动",
+              "variation": "图示明确标记为机制示意，不假装分析了输入音频"
+            },
+            {
+              "name": "二维结构场",
+              "window": "89–115秒、153–191秒",
+              "sequence": "格点建立、纹理逐渐显现、局部变化连续流动",
+              "variation": "只在二维、纹理、像素等话题触发，明确标记为结构示意"
+            },
+            {
+              "name": "映射与投影",
+              "window": "153–179秒",
+              "sequence": "源与目标分区、连接关系逐步建立",
+              "variation": "对象和关系取自当前稿件"
+            },
+            {
+              "name": "结构回顾",
+              "window": "228–293秒",
+              "sequence": "当前成分回到整体、重点依次回顾",
+              "variation": "没有依据时不补写公式、数据或科学结论"
+            }
+          ]
+        },
+        "scenes": [
+          {
+            "text": "一个问题，怎样带出新的理解？",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "harmonic_curtain",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "周期运动可以用旋转轨迹表示。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "harmonic_epicycle",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "复杂知识，也能讲得清楚。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "harmonic_letters",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "回到问题，重新理解整体。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "harmonic_halo",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "振动形成波形，多个波形可以叠加。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "harmonic_waves",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "频谱把声音的不同频率分开表示。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "harmonic_spectrum",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "相位发生偏移，波峰的位置随之改变。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "harmonic_phase",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "二维纹理将结构排列在同一张图中。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "harmonic_texture",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "理解的起点，是提出清楚的问题。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "harmonic_quote",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "先收集资料，再核对来源，最后整理结果。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "harmonic_steps",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "首先记录问题，随后尝试，最后回顾。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "harmonic_timeline",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "材料进入流程，经过检查，形成结果。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "harmonic_conveyor",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "整体包含材料、结构和联系。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "harmonic_stack",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "将整体拆分，观察各个成分之间的联系。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "harmonic_decompose",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "拆开外层，才能观察内部的联系。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "harmonic_peel",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "相比堆放，分类更方便查找。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "harmonic_split",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "效率与准确，都需要认真考虑。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "harmonic_balance",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "从零散记录，转为清楚的分类。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "harmonic_flip",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "中心概念连接材料、方法与目标。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "harmonic_radial",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "材料之间相互连接，形成结构。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "harmonic_network",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "观察、尝试与反馈，组成循环。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "harmonic_orbit",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "剔除重复资料，保留可查证的内容。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "harmonic_sieve",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "筛选相关材料，保留需要的部分。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "harmonic_funnel",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "先查找目录，再核对资料来源。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "harmonic_scanner",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "改变观察方向，投影的位置随之改变。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "harmonic_projection",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "把零散记录收集起来，再统一整理。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "harmonic_gather",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "将查证过的资料归档，方便下次查找。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "harmonic_drawer",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "整体包含部分，部分仍有自己的边界。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "harmonic_nested",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "如果标签准确，就保留，否则重新检查。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "harmonic_gate",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          },
+          {
+            "text": "回到起点，让下一次行动更清楚。",
+            "duration": 3,
+            "layers": [],
+            "motionRecipe": "harmonic_return",
+            "transition": "fade",
+            "transitionDuration": 0.15
+          }
+        ],
+        "audioVolume": 1
+      }
+    }
+  ],
+  "name": "弦外之理",
+  "updatedAt": "2026-11-30T13:00:45.627Z"
+}

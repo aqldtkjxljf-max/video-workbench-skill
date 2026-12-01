@@ -1,0 +1,8 @@
+{
+  "name": "black-text-video-studio",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "preview": "node server.mjs"
+  }
+}

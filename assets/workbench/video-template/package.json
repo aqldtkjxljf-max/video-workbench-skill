@@ -1,0 +1,23 @@
+{
+  "name": "black-text-video-template",
+  "version": "1.0.0",
+  "private": true,
+  "description": "黑底关键词动画模板：输入内容 JSON，直接渲染 MP4",
+  "scripts": {
+    "make": "node make.mjs",
+    "studio": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts BlackText out/video.mp4 --props=content.json",
+    "render:preview": "remotion render src/index.ts BlackText out/preview.mp4 --props=content.json --scale=0.5"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.545",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "remotion": "4.0.545"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.2",
+    "@types/react-dom": "19.2.2",
+    "typescript": "5.9.3"
+  }
+}

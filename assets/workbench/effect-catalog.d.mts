@@ -1,0 +1,16 @@
+export type EffectKind='headline'|'carousel'|'metric'|'stagger'|'orbit'|'glow'|'callouts'|'focus'|'definition'|'icon_grid'|'pair_matrix'|'spotlight'|'word_wall'|'device_pair'|'route'|'media_stack'|'token_split'|'evidence'|'check_grid'|'capacity'|'retrieval'|'vector'|'compare'|'vertical_steps'|'hub'|'bracket'|'goal_ring'|'branch'|'path_compare'|'book'|'asset_folder'|'progressive'|'ports'|'funnel'|'memory'|'boundary'|'loop'|'summary_table'|'delegation'|'system_network'|'quote_paper'|'paper_hook'|'paper_lines'|'eye_close'|'pose_shift'|'paper_note'|'paper_stamp'|'paper_end'|'paper_wipe';
+export type InformationKind='info_formula'|'info_binary'|'info_lens'|'info_field'|'info_histogram'|'info_title'|'info_reveal'|'info_axis'|'info_signal'|'info_particles'|'info_compare'|'info_noise'|'info_network'|'info_cards'|'info_quote';
+export type AdditionalMotionKind='letter_assemble'|'isometric_wall'|'glitch_title'|'page_fan'|'speech_bubble'|'loading_track'|'text_cylinder'|'code_cascade'|'nested_scope';
+export type EffectBinding={forText:string;title:string;hero:string;source?:'ai'|'text';visualKind?:string;labels:string[];notes:string[]};
+export type MotionMedia={kind:'image'|'video';src:string;fit?:'cover'|'contain'};
+export type AdaptiveEffect={version?:number;kind:EffectKind|AdditionalMotionKind|InformationKind;pace?:number;intensity?:number;options?:Record<string,number>;media?:MotionMedia;mediaSlots?:MotionMedia[];binding?:EffectBinding};
+export const EFFECTS:Record<EffectKind|AdditionalMotionKind|InformationKind,{name:string;source:string;description:string;group?:string;layers?:any[];refs?:any[];timeline?:any[];bindings?:Record<string,string>;exclusions?:string;geometry?:any;timing?:any}>;
+export const EXTRA_EFFECTS:Partial<typeof EFFECTS>;
+export const MOTION_CONTROLS:Record<string,{label:string;min:number;max:number;step:number;default:number}>;
+export function chooseMotion(text:string,index:number,count:number,allowed:string[]):EffectKind;
+export function flat(value:unknown):string;
+export function extractKeywords(text:string):string[];
+export function makeBinding(text:string,title?:string,candidate?:EffectBinding):EffectBinding;
+export function resolveEffect(scene:{text:string;effect?:AdaptiveEffect},title?:string):(AdaptiveEffect & {binding:EffectBinding}) | null;
+export function adaptEffectScene(scene:any,recipe:AdaptiveEffect,title:string):any;
+export function enrichEffectBindings(plan:any,options:any):Promise<any>;

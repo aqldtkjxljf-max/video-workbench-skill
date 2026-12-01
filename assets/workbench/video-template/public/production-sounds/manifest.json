@@ -1,0 +1,20 @@
+[
+  {
+    "kind": "tap",
+    "duration": 0.06,
+    "peak": 0.458598269973181,
+    "sha256": "2efc4af24b37964b38ed497498ba3e0d8834a1a4d0521e62ae75868c290e08f6"
+  },
+  {
+    "kind": "swish",
+    "duration": 0.28,
+    "peak": 0.7079457843828508,
+    "sha256": "f155daf4124599b8a4e9ed9dc4ec195d68ef5b82e2083b83bd1bedeb4133db9e"
+  },
+  {
+    "kind": "chime",
+    "duration": 0.75,
+    "peak": 0.7079457843833435,
+    "sha256": "2fb410ccefdb4ed50e27093bfbfa901eca7498da50fac8b2da61c02a81e2c879"
+  }
+]
